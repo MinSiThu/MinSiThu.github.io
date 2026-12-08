@@ -1,40 +1,920 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Min Si Thu Portfolio</title>
-    <link rel="stylesheet" href="/assets/normalize.css">
-    <link rel="stylesheet" href="/assets/style.css">
+  <meta charset="utf-8">
+  <script>(function(d){d.classList.add("js");try{var t=localStorage.getItem("mst-mode");if(t==="dark")d.dataset.theme="dark"}catch(e){}})(document.documentElement)</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Min Si Thu — AI Solutions Lead, Business Development &amp; Creator of MyanmarGPT</title>
+  <meta name="description" content="Min Si Thu leads AI and business projects from first pitch to launch: business development, sales and marketing, custom language models, full-stack products and AI workshops. Creator of MyanmarGPT, with 8+ years delivering for teams in Myanmar and Thailand.">
+  <meta name="author" content="Min Si Thu">
+  <meta name="keywords" content="Min Si Thu, Sailor2, multilingual LLM research, V8 Coffee, AI engineer, LLM engineer, Hindi Sanskrit Marathi language models, blockchain engineer, MyanmarGPT, Burmese GPT, Burmese NLP, Myanmar AI, full-stack developer Myanmar, FastAPI developer, Node.js developer, Flutter developer, University of Medicine Mandalay, MBBS developer, Hugging Face, open source">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <link rel="canonical" href="https://minsithu.github.io/">
+  <meta name="theme-color" content="#fbfaf7">
+  <meta name="color-scheme" content="light">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="profile">
+  <meta property="og:site_name" content="Min Si Thu">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:url" content="https://minsithu.github.io/">
+  <meta property="og:title" content="Min Si Thu — AI Solutions Lead &amp; Business Development">
+  <meta property="og:description" content="I turned ideas into business results: business development, sales and marketing, language models, full-stack products and launches.">
+  <meta property="og:image" content="https://minsithu.github.io/assets/imgs/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Min Si Thu — AI Engineer and creator of MyanmarGPT">
+  <meta property="profile:first_name" content="Min Si">
+  <meta property="profile:last_name" content="Thu">
+  <meta property="profile:username" content="MinSiThu">
+
+  <!-- Twitter / X -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:creator" content="@minsith09364146">
+  <meta name="twitter:title" content="Min Si Thu — AI Solutions Lead &amp; Business Development">
+  <meta name="twitter:description" content="I turned ideas into business results: business development, sales and marketing, language models, full-stack products and launches.">
+  <meta name="twitter:image" content="https://minsithu.github.io/assets/imgs/og-image.png">
+
+  <!-- Icons & manifest -->
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/imgs/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="me" href="https://github.com/MinSiThu">
+
+  <link rel="preload" as="image" href="/assets/imgs/avatar.webp" type="image/webp" fetchpriority="high">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&amp;family=Inter:wght@400;500;600&amp;display=swap">
+  <link rel="stylesheet" href="/assets/css/site.css">
+
+  <!-- Structured data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "ProfilePage",
+        "@id": "https://minsithu.github.io/#profilepage",
+        "url": "https://minsithu.github.io/",
+        "name": "Min Si Thu — AI Engineer & Creator of MyanmarGPT",
+        "inLanguage": "en",
+        "dateModified": "2026-12-08",
+        "mainEntity": { "@id": "https://minsithu.github.io/#person" },
+        "isPartOf": { "@id": "https://minsithu.github.io/#website" }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://minsithu.github.io/#website",
+        "url": "https://minsithu.github.io/",
+        "name": "Min Si Thu",
+        "publisher": { "@id": "https://minsithu.github.io/#person" }
+      },
+      {
+        "@type": "Person",
+        "@id": "https://minsithu.github.io/#person",
+        "name": "Min Si Thu",
+        "alternateName": ["MinSiThu", "jojo-ai-mst"],
+        "url": "https://minsithu.github.io/",
+        "image": "https://minsithu.github.io/assets/imgs/avatar.jpg",
+        "jobTitle": "AI Solutions Lead & Business Development",
+        "alumniOf": { "@type": "CollegeOrUniversity", "name": "University of Medicine, Mandalay", "address": { "@type": "PostalAddress", "addressLocality": "Mandalay", "addressCountry": "MM" } },
+        "award": ["Top 20, Myanmar Mathematics Olympiad (2016)", "Best Research Award contributor, 3rd MBBS, University of Medicine, Mandalay"],
+        "hasCredential": [
+          { "@type": "EducationalOccupationalCredential", "name": "Introduction to Computer Vision", "recognizedBy": { "@type": "Organization", "name": "Simbolo AI" } },
+          { "@type": "EducationalOccupationalCredential", "name": "Basic IoT", "recognizedBy": { "@type": "Organization", "name": "Myanmar Computer Professionals Association" } },
+          { "@type": "EducationalOccupationalCredential", "name": "Basic Java", "recognizedBy": { "@type": "Organization", "name": "INet Private University" } }
+        ],
+        "description": "AI engineer and full-stack developer trained in medicine (MBBS) at the University of Medicine, Mandalay. Former R&D engineer building Hindi, Sanskrit and Marathi language models at NUOS AI in Bangkok, and AI & blockchain engineer at AhinsaAI. Creator of MyanmarGPT, the first usable Burmese-language GPT, and founder of the MyanmarGPT Movement.",
+        "nationality": { "@type": "Country", "name": "Myanmar" },
+        "homeLocation": { "@type": "Place", "address": { "@type": "PostalAddress", "addressCountry": "MM" } },
+        "knowsLanguage": ["en", "my"],
+        "knowsAbout": ["Anomaly Detection", "Indic language models", "Blockchain", "Decentralization", "Microservices", "Full-stack web development", "Backend development", "FastAPI", "Node.js", "React", "Next.js", "Flutter", "MQTT", "IoT", "Medicine", "Natural Language Processing", "Large Language Models", "Burmese language", "Machine Learning", "Computer Vision", "TensorFlow", "PyTorch", "Hugging Face Transformers", "JavaScript", "Python", "Flutter", "FastAPI", "Django", "Solidity", "Medical AI"],
+        "sameAs": [
+          "https://github.com/MinSiThu",
+          "https://huggingface.co/jojo-ai-mst",
+          "https://www.linkedin.com/in/min-si-thu",
+          "https://medium.com/@minsithu_53495",
+          "https://www.youtube.com/@mstengine286",
+          "https://twitter.com/minsith09364146",
+          "https://www.kaggle.com/minsithu",
+          "https://github.com/MyanmarGPT-Movement",
+          "https://scholar.google.com/citations?user=VE9hhiMAAAAJ",
+          "https://leanpub.com/u/minsithu"
+        ]
+      },
+      {
+        "@type": "Book",
+        "name": "Web 3 Culture",
+        "alternateName": "Web 3 ယဉ်ကျေးမှု",
+        "url": "https://leanpub.com/web3culture",
+        "inLanguage": "my",
+        "bookFormat": "https://schema.org/EBook",
+        "author": { "@id": "https://minsithu.github.io/#person" },
+        "about": ["Blockchain", "Cryptocurrency", "NFT", "Decentralization", "DAO", "Cryptography"]
+      },
+      {
+        "@type": "Book",
+        "name": "Tedim-English-Burmese Handbook",
+        "url": "https://leanpub.com/tedim-english-burmese-handbook",
+        "inLanguage": ["ctd", "en", "my"],
+        "bookFormat": "https://schema.org/EBook",
+        "dateModified": "2024-11-19",
+        "author": [{ "@id": "https://minsithu.github.io/#person" }, { "@type": "Person", "name": "Thang Gin" }, { "@type": "Person", "name": "James" }],
+        "about": ["Tedim Chin language", "Endangered language preservation"]
+      },
+      {
+        "@type": "ScholarlyArticle",
+        "headline": "Sailor2: Sailing in South-East Asia with Inclusive Multilingual LLMs",
+        "url": "https://arxiv.org/abs/2502.12982",
+        "identifier": "arXiv:2502.12982",
+        "datePublished": "2025-02",
+        "isPartOf": { "@type": "Periodical", "name": "arXiv preprint" },
+        "author": [{ "@id": "https://minsithu.github.io/#person" }],
+        "about": ["Multilingual large language models", "South-East Asian languages"]
+      },
+      {
+        "@type": "SoftwareSourceCode",
+        "name": "MyanmarGPT",
+        "description": "The very first and largest usable Burmese-language GPT, with 128M, 1.42B, Chat and X variants.",
+        "codeRepository": "https://github.com/MinSiThu/MyanmarGPT",
+        "programmingLanguage": "Python",
+        "author": { "@id": "https://minsithu.github.io/#person" },
+        "keywords": "Burmese GPT, Myanmar language model, generative AI"
+      },
+      {
+        "@type": "SoftwareSourceCode",
+        "name": "burmese-voice",
+        "description": "A voice-command AI library for the Burmese language, running in the browser with TensorFlow.js.",
+        "codeRepository": "https://github.com/MinSiThu/burmese-voice",
+        "programmingLanguage": "JavaScript",
+        "url": "https://burmese-voice.vercel.app",
+        "author": { "@id": "https://minsithu.github.io/#person" }
+      }
+    ]
+  }
+  </script>
 </head>
 <body>
-    <main>
-        <nav>
-            <h1 class="title">Min Si Thu</h1>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <svg class="art-defs" width="0" height="0" aria-hidden="true" focusable="false" style="position:absolute;width:0;height:0;overflow:hidden"><defs><linearGradient id="aW" x1="0" y1="0" x2=".35" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#ece6dc"/></linearGradient><linearGradient id="aC" x1="0" y1="0" x2=".4" y2="1"><stop offset="0" stop-color="#fffaf1"/><stop offset="1" stop-color="#ffd9a3"/></linearGradient><linearGradient id="aG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffe58f"/><stop offset=".55" stop-color="#ffc23d"/><stop offset="1" stop-color="#f08a1c"/></linearGradient><linearGradient id="aK" x1="0" y1="0" x2=".3" y2="1"><stop offset="0" stop-color="#2b5148"/><stop offset="1" stop-color="#0a1d19"/></linearGradient><linearGradient id="aR" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff8d76"/><stop offset="1" stop-color="#e5433a"/></linearGradient><radialGradient id="aGlow" cx=".5" cy=".42" r=".55"><stop offset="0" stop-color="#ffffff" stop-opacity=".42"/><stop offset=".6" stop-color="#ffffff" stop-opacity=".1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient><filter id="aDrop" x="-25%" y="-25%" width="150%" height="160%"><feDropShadow dx="0" dy="6" stdDeviation="5" flood-color="#0b1a2e" flood-opacity=".3"/></filter></defs></svg>
+
+  <header class="site-header" id="top">
+    <nav class="wrap nav" aria-label="Main">
+      <a class="brand" href="#top" aria-label="Min Si Thu, home"><span class="brand-mark" aria-hidden="true">MST</span><span class="brand-name">Min Si Thu</span></a>
+      <ul class="nav-links">
+        <li><a href="#services">Services</a></li>
+        <li><a href="#work">Work</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#books">Books</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#writing">Writing</a></li>
+      </ul>
+      <button class="icon-btn" id="modeBtn" type="button" aria-label="Switch to dark mode"><svg class="ico ico-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg><svg class="ico ico-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+      <a class="btn btn-primary btn-sm" href="https://www.linkedin.com/in/min-si-thu" rel="noopener">Let's talk</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- ============ Hero ============ -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="status rise" style="--d:0"><span class="status-dot" aria-hidden="true"></span>Open to collaborate for impactful projects</p>
+          <h1 id="hero-title" class="rise" style="--d:1">I turned ideas into <em>business results.</em></h1>
+          <p class="hero-lede rise" style="--d:2">I'm <strong>Min Si Thu</strong>, an AI solutions lead and business developer from Myanmar, based in Bangkok. I find the opportunity, win the client, build the product and launch it, from <strong>MyanmarGPT</strong> to sales and distribution for <strong>V8 Coffee</strong>.</p>
+          <div class="cta-row rise" style="--d:3">
+            <a class="btn btn-primary" href="#work">See my work <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            <a class="btn btn-ghost" href="https://www.linkedin.com/in/min-si-thu" rel="noopener">Message me on LinkedIn</a>
+          </div>
+          <div class="trusted rise" style="--d:4">
+            <p>Delivered for</p>
             <ul>
-                <li><a href="#works">Works</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="https://www.linkedin.com/in/min-si-thu-265917171" target="__blank">Linkedin</a></li>
+              <li>Grand Royal Beverages</li><li>V8 Coffee</li><li>NUOS AI</li><li>AhinsaAI</li><li>WKM</li><li>AGI Banking</li>
             </ul>
-        </nav>
-
-        <section class="mainTextSection">
-            <p class="mainText">
-               A developer,
-               a doctor, <br>
-               who loves to provide solutions &amp; build cybernetically green environment.
-            </p>
-        </section>
-    </main>
-
-    <section class="grid-container">
-        <h2 class="grid-title" id="works">Works</h2>
-        <div class="grid">
-            <div>
-                <img class="responsive" src="/assets/imgs/works/yayphat.png" alt="YayPhat Social Network">
-            </div>
+          </div>
         </div>
+
+        <div class="bento" aria-label="Highlights">
+          <figure class="b-photo rise" style="--d:1">
+            <picture><source srcset="/assets/imgs/avatar.webp" type="image/webp"><img src="/assets/imgs/avatar.jpg" alt="Min Si Thu" width="400" height="400" fetchpriority="high"></picture>
+            <figcaption><strong>Min Si Thu</strong><span>Bangkok, Thailand</span></figcaption>
+          </figure>
+          <a class="b-card rise" style="--d:2;--c:#2f9e62" href="https://github.com/MinSiThu/MyanmarGPT" rel="noopener">
+            <span class="b-k">MyanmarGPT</span><span class="b-v">1.42B</span><span class="b-l">parameter Burmese GPT, open source</span>
+            <svg class="art" viewBox="0 0 200 200" aria-hidden="true" focusable="false"><circle cx="100" cy="100" r="92" fill="url(#aGlow)"/><circle cx="100" cy="100" r="78" fill="none" stroke="#ffffff" stroke-width="1.6" stroke-dasharray="1.5 7" stroke-linecap="round" opacity=".45"/><circle cx="100" cy="100" r="60" fill="#ffffff" opacity=".07"/><path d="M17.1 107.0Q18.2 111.5 22.7 112.6Q18.2 113.8 17.1 118.3Q15.9 113.8 11.4 112.6Q15.9 111.5 17.1 107.0Z" fill="#ffffff" opacity=".85"/><path d="M134.9 176.8Q135.9 180.8 139.9 181.8Q135.9 182.8 134.9 186.8Q133.9 182.8 129.9 181.8Q133.9 180.8 134.9 176.8Z" fill="#ffffff" opacity=".85"/><path d="M52.6 17.3Q53.4 20.5 56.7 21.3Q53.4 22.1 52.6 25.3Q51.8 22.1 48.6 21.3Q51.8 20.5 52.6 17.3Z" fill="#ffffff" opacity=".85"/><circle cx="51.4" cy="167.5" r="1.9" fill="#ffffff" opacity=".5"/><circle cx="91.9" cy="126.0" r="1.4" fill="#ffffff" opacity=".5"/><circle cx="174.5" cy="149.3" r="1.4" fill="#ffffff" opacity=".5"/><circle cx="32.1" cy="49.1" r="1.8" fill="#ffffff" opacity=".5"/><ellipse cx="100" cy="176" rx="54" ry="7" fill="#000" opacity=".14"/><g class="art-fg" filter="url(#aDrop)"><rect x="36" y="44" width="128" height="96" rx="28" fill="url(#aW)"/><path d="M59.84 138L77.84 162L85.84 138Z" fill="url(#aW)"/><text x="100" y="114" font-family="'Noto Sans Myanmar','Myanmar Sangam MN','Padauk',sans-serif" font-size="70" font-weight="700" fill="#12302a" text-anchor="middle">မ</text><rect x="58" y="124" width="84" height="6" rx="3" fill="url(#aK)" opacity=".12"/><path d="M160 22Q163.24 36.76 178 40Q163.24 43.24 160 58Q156.76 43.24 142 40Q156.76 36.76 160 22Z" fill="url(#aG)"/><path d="M36 24Q37.8 32.2 46 34Q37.8 35.8 36 44Q34.2 35.8 26 34Q34.2 32.2 36 24Z" fill="url(#aC)"/></g></svg>
+          </a>
+          <a class="b-card rise" style="--d:3;--c:#e9a23b" href="#now">
+            <span class="b-k">V8 Coffee</span><span class="b-v">BD &amp; Sales</span><span class="b-l">leading marketing &amp; distribution</span>
+            <svg class="art" viewBox="0 0 200 200" aria-hidden="true" focusable="false"><circle cx="100" cy="100" r="92" fill="url(#aGlow)"/><circle cx="100" cy="100" r="78" fill="none" stroke="#ffffff" stroke-width="1.6" stroke-dasharray="1.5 7" stroke-linecap="round" opacity=".45"/><circle cx="100" cy="100" r="60" fill="#ffffff" opacity=".07"/><path d="M42.3 152.9Q43.5 157.6 48.2 158.8Q43.5 160.0 42.3 164.7Q41.1 160.0 36.4 158.8Q41.1 157.6 42.3 152.9Z" fill="#ffffff" opacity=".85"/><path d="M184.8 64.6Q185.7 68.5 189.7 69.5Q185.7 70.5 184.8 74.4Q183.8 70.5 179.8 69.5Q183.8 68.5 184.8 64.6Z" fill="#ffffff" opacity=".85"/><path d="M187.1 74.1Q188.2 78.3 192.3 79.3Q188.2 80.4 187.1 84.6Q186.1 80.4 181.9 79.3Q186.1 78.3 187.1 74.1Z" fill="#ffffff" opacity=".85"/><circle cx="157.7" cy="146.3" r="1.8" fill="#ffffff" opacity=".5"/><circle cx="154.5" cy="52.4" r="2.4" fill="#ffffff" opacity=".5"/><circle cx="145.2" cy="179.3" r="2.0" fill="#ffffff" opacity=".5"/><circle cx="142.7" cy="92.6" r="2.2" fill="#ffffff" opacity=".5"/><ellipse cx="100" cy="176" rx="54" ry="7" fill="#000" opacity=".14"/><g class="art-fg" filter="url(#aDrop)"><path d="M88 40q-9-10 0-20M112 40q9-10 0-20" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".85"/><path d="M60 62H140L150 168H50Z" fill="url(#aC)"/><rect x="56" y="48" width="88" height="18" rx="5" fill="url(#aW)"/><path d="M60 66H140L141 76H59Z" fill="#000" opacity=".08"/><circle cx="100" cy="118" r="28" fill="url(#aK)"/><text x="100" y="128" font-family="'Bricolage Grotesque','Inter',sans-serif" font-size="28" font-weight="800" fill="#fff3dc" text-anchor="middle">V8</text><g fill="url(#aK)"><ellipse cx="160" cy="150" rx="10" ry="14" transform="rotate(30 160 150)"/><ellipse cx="38" cy="156" rx="9" ry="13" transform="rotate(-25 38 156)"/></g><path d="M154 140q8 10 12 20M33 146q6 10 10 20" stroke="#fff3dc" stroke-width="2.5" fill="none" stroke-linecap="round"/></g></svg>
+          </a>
+          <a class="b-card b-wide rise" style="--d:4;--c:#2c6e9e" href="#work">
+            <svg class="art" viewBox="0 0 200 200" aria-hidden="true" focusable="false"><circle cx="100" cy="100" r="92" fill="url(#aGlow)"/><circle cx="100" cy="100" r="78" fill="none" stroke="#ffffff" stroke-width="1.6" stroke-dasharray="1.5 7" stroke-linecap="round" opacity=".45"/><circle cx="100" cy="100" r="60" fill="#ffffff" opacity=".07"/><path d="M187.7 67.1Q189.0 72.1 194.1 73.4Q189.0 74.7 187.7 79.8Q186.5 74.7 181.4 73.4Q186.5 72.1 187.7 67.1Z" fill="#ffffff" opacity=".85"/><path d="M50.7 169.0Q51.6 172.7 55.3 173.6Q51.6 174.5 50.7 178.2Q49.8 174.5 46.1 173.6Q49.8 172.7 50.7 169.0Z" fill="#ffffff" opacity=".85"/><path d="M137.5 10.3Q138.7 15.1 143.5 16.3Q138.7 17.5 137.5 22.2Q136.3 17.5 131.5 16.3Q136.3 15.1 137.5 10.3Z" fill="#ffffff" opacity=".85"/><circle cx="17.1" cy="75.2" r="2.3" fill="#ffffff" opacity=".5"/><circle cx="138.2" cy="39.4" r="1.4" fill="#ffffff" opacity=".5"/><circle cx="46.3" cy="142.6" r="1.3" fill="#ffffff" opacity=".5"/><circle cx="33.7" cy="22.9" r="1.4" fill="#ffffff" opacity=".5"/><g class="art-fg" filter="url(#aDrop)"><path d="M22 52V34H40M160 34H178V52M178 132V150H160M40 150H22V132" fill="none" stroke="#ffcc4d" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M30 92Q100 32 170 92Q100 152 30 92Z" fill="url(#aW)"/><circle cx="100" cy="92" r="30" fill="url(#aG)"/><line x1="117.0" y1="92.0" x2="128.0" y2="92.0" stroke="#c9861c" stroke-width="2" opacity=".6"/><line x1="114.7" y1="100.5" x2="124.2" y2="106.0" stroke="#c9861c" stroke-width="2" opacity=".6"/><line x1="108.5" y1="106.7" x2="114.0" y2="116.2" stroke="#c9861c" stroke-width="2" opacity=".6"/><line x1="100.0" y1="109.0" x2="100.0" y2="120.0" stroke="#c9861c" stroke-width="2" opacity=".6"/><line x1="91.5" y1="106.7" x2="86.0" y2="116.2" stroke="#c9861c" stroke-width="2" opacity=".6"/><line x1="85.3" y1="100.5" x2="75.8" y2="106.0" stroke="#c9861c" stroke-width="2" opacity=".6"/><line x1="83.0" y1="92.0" x2="72.0" y2="92.0" stroke="#c9861c" stroke-width="2" opacity=".6"/><line x1="85.3" y1="83.5" x2="75.8" y2="78.0" stroke="#c9861c" stroke-width="2" opacity=".6"/><line x1="91.5" y1="77.3" x2="86.0" y2="67.8" stroke="#c9861c" stroke-width="2" opacity=".6"/><line x1="100.0" y1="75.0" x2="100.0" y2="64.0" stroke="#c9861c" stroke-width="2" opacity=".6"/><line x1="108.5" y1="77.3" x2="114.0" y2="67.8" stroke="#c9861c" stroke-width="2" opacity=".6"/><line x1="114.7" y1="83.5" x2="124.2" y2="78.0" stroke="#c9861c" stroke-width="2" opacity=".6"/><circle cx="100" cy="92" r="14" fill="url(#aK)"/><circle cx="93" cy="85" r="5" fill="url(#aW)"/><circle cx="108" cy="99" r="2.2" fill="url(#aW)" opacity=".8"/><path d="M38 92H58M142 92H162" stroke="#12302a" stroke-width="2" stroke-dasharray="3 4" opacity=".3"/><polyline points="22,170 48,170 58,162 68,174 80,170 98,170 108,138 118,180 128,170 150,170 160,165 178,170" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="108" cy="138" r="8" fill="url(#aR)"/><circle cx="108" cy="138" r="14" fill="none" stroke="#ff6b5a" stroke-width="2" opacity=".55"/></g></svg>
+            <span><span class="b-k">Key client · Grand Royal Beverages</span><span class="b-v">2 AI projects</span><span class="b-l">Computer vision · Anomaly detection</span></span>
+          </a>
+        </div>
+      </div>
+
+      <ul class="wrap stats" aria-label="At a glance">
+        <li><b>8+</b><span>years delivering software</span></li>
+        <li><b>15</b><span>client &amp; partner teams</span></li>
+        <li><b>50+</b><span>open models &amp; datasets</span></li>
+        <li><b>4</b><span>courses designed &amp; taught</span></li>
+      </ul>
     </section>
+
+    <!-- ============ Services ============ -->
+    <section class="section" id="services" aria-labelledby="services-title">
+      <div class="wrap">
+      <header class="sec-head">
+        <p class="sec-label"><span>01</span>Services</p>
+        <h2 id="services-title">One partner from first pitch to launch</h2>
+        <p>Commercial and technical, so nothing gets lost between the deal and the delivery.</p>
+      </header>
+      <ol class="services">
+        <li class="service">
+          <span class="service-no">01</span>
+          <h3>AI Strategy &amp; Workshops</h3>
+          <p>Find where AI pays off for your business, then train your team to use it with confidence.</p>
+          <p class="service-proof"><span>Track record</span>Grand Royal Beverages · V8 Coffee AI workshop</p>
+        </li>
+        <li class="service">
+          <span class="service-no">02</span>
+          <h3>Custom AI &amp; Language Models</h3>
+          <p>From data collection to a model your customers can talk to, in their own language.</p>
+          <p class="service-proof"><span>Track record</span>Grand Royal Beverages (computer vision, anomaly detection) · MyanmarGPT · Indic LLMs</p>
+        </li>
+        <li class="service">
+          <span class="service-no">03</span>
+          <h3>Full-Stack Products</h3>
+          <p>Web, mobile and back-end systems that scale, documented so your team can own them.</p>
+          <p class="service-proof"><span>Track record</span>WKM fintech · YayPhat · Tori Travel</p>
+        </li>
+        <li class="service">
+          <span class="service-no">04</span>
+          <h3>Business Development &amp; Sales</h3>
+          <p>Find the market and win the client: partnerships, pitches, sales, marketing and go-to-market.</p>
+          <p class="service-proof"><span>Track record</span>CBDO-style contract work · V8 Coffee sales &amp; distribution</p>
+        </li>
+      </ol>
+      </div>
+    </section>
+
+    <!-- ============ Work ============ -->
+    <section class="section alt" id="work" aria-labelledby="work-title">
+      <div class="wrap">
+      <header class="sec-head">
+        <p class="sec-label"><span>02</span>Selected work</p>
+        <h2 id="work-title">Products, clients and research</h2>
+        <p>A few of the things I have scoped, built and shipped.</p>
+      </header>
+      <ul class="cases">
+        <li class="case case--big" style="--c:#2c6e9e">
+          <a href="#experience">
+            <span class="case-body">
+              <span class="case-kicker">Key client · 2 AI projects</span>
+              <span class="case-title">Grand Royal Beverages</span>
+              <span class="case-desc">One of my biggest clients. Two separate projects, delivered end to end, plus training their team to run them.</span><span class="case-subs"><span><b>01</b> Computer vision</span><span><b>02</b> Anomaly detection</span></span>
+            </span>
+            <span class="case-art"><svg class="art" viewBox="0 0 200 200" aria-hidden="true" focusable="false"><circle cx="100" cy="100" r="92" fill="url(#aGlow)"/><circle cx="100" cy="100" r="78" fill="none" stroke="#ffffff" stroke-width="1.6" stroke-dasharray="1.5 7" stroke-linecap="round" opacity=".45"/><circle cx="100" cy="100" r="60" fill="#ffffff" opacity=".07"/><path d="M187.7 67.1Q189.0 72.1 194.1 73.4Q189.0 74.7 187.7 79.8Q186.5 74.7 181.4 73.4Q186.5 72.1 187.7 67.1Z" fill="#ffffff" opacity=".85"/><path d="M50.7 169.0Q51.6 172.7 55.3 173.6Q51.6 174.5 50.7 178.2Q49.8 174.5 46.1 173.6Q49.8 172.7 50.7 169.0Z" fill="#ffffff" opacity=".85"/><path d="M137.5 10.3Q138.7 15.1 143.5 16.3Q138.7 17.5 137.5 22.2Q136.3 17.5 131.5 16.3Q136.3 15.1 137.5 10.3Z" fill="#ffffff" opacity=".85"/><circle cx="17.1" cy="75.2" r="2.3" fill="#ffffff" opacity=".5"/><circle cx="138.2" cy="39.4" r="1.4" fill="#ffffff" opacity=".5"/><circle cx="46.3" cy="142.6" r="1.3" fill="#ffffff" opacity=".5"/><circle cx="33.7" cy="22.9" r="1.4" fill="#ffffff" opacity=".5"/><g class="art-fg" filter="url(#aDrop)"><path d="M22 52V34H40M160 34H178V52M178 132V150H160M40 150H22V132" fill="none" stroke="#ffcc4d" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M30 92Q100 32 170 92Q100 152 30 92Z" fill="url(#aW)"/><circle cx="100" cy="92" r="30" fill="url(#aG)"/><line x1="117.0" y1="92.0" x2="128.0" y2="92.0" stroke="#c9861c" stroke-width="2" opacity=".6"/><line x1="114.7" y1="100.5" x2="124.2" y2="106.0" stroke="#c9861c" stroke-width="2" opacity=".6"/><line x1="108.5" y1="106.7" x2="114.0" y2="116.2" stroke="#c9861c" stroke-width="2" opacity=".6"/><line x1="100.0" y1="109.0" x2="100.0" y2="120.0" stroke="#c9861c" stroke-width="2" opacity=".6"/><line x1="91.5" y1="106.7" x2="86.0" y2="116.2" stroke="#c9861c" stroke-width="2" opacity=".6"/><line x1="85.3" y1="100.5" x2="75.8" y2="106.0" stroke="#c9861c" stroke-width="2" opacity=".6"/><line x1="83.0" y1="92.0" x2="72.0" y2="92.0" stroke="#c9861c" stroke-width="2" opacity=".6"/><line x1="85.3" y1="83.5" x2="75.8" y2="78.0" stroke="#c9861c" stroke-width="2" opacity=".6"/><line x1="91.5" y1="77.3" x2="86.0" y2="67.8" stroke="#c9861c" stroke-width="2" opacity=".6"/><line x1="100.0" y1="75.0" x2="100.0" y2="64.0" stroke="#c9861c" stroke-width="2" opacity=".6"/><line x1="108.5" y1="77.3" x2="114.0" y2="67.8" stroke="#c9861c" stroke-width="2" opacity=".6"/><line x1="114.7" y1="83.5" x2="124.2" y2="78.0" stroke="#c9861c" stroke-width="2" opacity=".6"/><circle cx="100" cy="92" r="14" fill="url(#aK)"/><circle cx="93" cy="85" r="5" fill="url(#aW)"/><circle cx="108" cy="99" r="2.2" fill="url(#aW)" opacity=".8"/><path d="M38 92H58M142 92H162" stroke="#12302a" stroke-width="2" stroke-dasharray="3 4" opacity=".3"/><polyline points="22,170 48,170 58,162 68,174 80,170 98,170 108,138 118,180 128,170 150,170 160,165 178,170" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="108" cy="138" r="8" fill="url(#aR)"/><circle cx="108" cy="138" r="14" fill="none" stroke="#ff6b5a" stroke-width="2" opacity=".55"/></g></svg></span>
+          </a>
+        </li>
+        <li class="case case--wide" style="--c:#2f9e62">
+          <a href="https://github.com/MinSiThu/MyanmarGPT" rel="noopener">
+            <span class="case-body">
+              <span class="case-kicker">Product · 2023</span>
+              <span class="case-title">MyanmarGPT</span>
+              <span class="case-desc">Took Burmese generative AI from idea to public release: 128M to 1.42B parameters, open source, runs on everyday devices.</span>
+            </span>
+            <span class="case-art"><svg class="art" viewBox="0 0 200 200" aria-hidden="true" focusable="false"><circle cx="100" cy="100" r="92" fill="url(#aGlow)"/><circle cx="100" cy="100" r="78" fill="none" stroke="#ffffff" stroke-width="1.6" stroke-dasharray="1.5 7" stroke-linecap="round" opacity=".45"/><circle cx="100" cy="100" r="60" fill="#ffffff" opacity=".07"/><path d="M17.1 107.0Q18.2 111.5 22.7 112.6Q18.2 113.8 17.1 118.3Q15.9 113.8 11.4 112.6Q15.9 111.5 17.1 107.0Z" fill="#ffffff" opacity=".85"/><path d="M134.9 176.8Q135.9 180.8 139.9 181.8Q135.9 182.8 134.9 186.8Q133.9 182.8 129.9 181.8Q133.9 180.8 134.9 176.8Z" fill="#ffffff" opacity=".85"/><path d="M52.6 17.3Q53.4 20.5 56.7 21.3Q53.4 22.1 52.6 25.3Q51.8 22.1 48.6 21.3Q51.8 20.5 52.6 17.3Z" fill="#ffffff" opacity=".85"/><circle cx="51.4" cy="167.5" r="1.9" fill="#ffffff" opacity=".5"/><circle cx="91.9" cy="126.0" r="1.4" fill="#ffffff" opacity=".5"/><circle cx="174.5" cy="149.3" r="1.4" fill="#ffffff" opacity=".5"/><circle cx="32.1" cy="49.1" r="1.8" fill="#ffffff" opacity=".5"/><ellipse cx="100" cy="176" rx="54" ry="7" fill="#000" opacity=".14"/><g class="art-fg" filter="url(#aDrop)"><rect x="36" y="44" width="128" height="96" rx="28" fill="url(#aW)"/><path d="M59.84 138L77.84 162L85.84 138Z" fill="url(#aW)"/><text x="100" y="114" font-family="'Noto Sans Myanmar','Myanmar Sangam MN','Padauk',sans-serif" font-size="70" font-weight="700" fill="#12302a" text-anchor="middle">မ</text><rect x="58" y="124" width="84" height="6" rx="3" fill="url(#aK)" opacity=".12"/><path d="M160 22Q163.24 36.76 178 40Q163.24 43.24 160 58Q156.76 43.24 142 40Q156.76 36.76 160 22Z" fill="url(#aG)"/><path d="M36 24Q37.8 32.2 46 34Q37.8 35.8 36 44Q34.2 35.8 26 34Q34.2 32.2 36 24Z" fill="url(#aC)"/></g></svg></span>
+          </a>
+        </li>
+        <li class="case case--small" style="--c:#e9a23b">
+          <a href="#now">
+            <span class="case-body">
+              <span class="case-kicker">Client · Mandalay · 2026</span>
+              <span class="case-title">V8 Coffee</span>
+              <span class="case-desc">Leading business development and the sales, marketing and distribution team for a premium coffee brand.</span>
+            </span>
+            <span class="case-art"><svg class="art" viewBox="0 0 200 200" aria-hidden="true" focusable="false"><circle cx="100" cy="100" r="92" fill="url(#aGlow)"/><circle cx="100" cy="100" r="78" fill="none" stroke="#ffffff" stroke-width="1.6" stroke-dasharray="1.5 7" stroke-linecap="round" opacity=".45"/><circle cx="100" cy="100" r="60" fill="#ffffff" opacity=".07"/><path d="M42.3 152.9Q43.5 157.6 48.2 158.8Q43.5 160.0 42.3 164.7Q41.1 160.0 36.4 158.8Q41.1 157.6 42.3 152.9Z" fill="#ffffff" opacity=".85"/><path d="M184.8 64.6Q185.7 68.5 189.7 69.5Q185.7 70.5 184.8 74.4Q183.8 70.5 179.8 69.5Q183.8 68.5 184.8 64.6Z" fill="#ffffff" opacity=".85"/><path d="M187.1 74.1Q188.2 78.3 192.3 79.3Q188.2 80.4 187.1 84.6Q186.1 80.4 181.9 79.3Q186.1 78.3 187.1 74.1Z" fill="#ffffff" opacity=".85"/><circle cx="157.7" cy="146.3" r="1.8" fill="#ffffff" opacity=".5"/><circle cx="154.5" cy="52.4" r="2.4" fill="#ffffff" opacity=".5"/><circle cx="145.2" cy="179.3" r="2.0" fill="#ffffff" opacity=".5"/><circle cx="142.7" cy="92.6" r="2.2" fill="#ffffff" opacity=".5"/><ellipse cx="100" cy="176" rx="54" ry="7" fill="#000" opacity=".14"/><g class="art-fg" filter="url(#aDrop)"><path d="M88 40q-9-10 0-20M112 40q9-10 0-20" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".85"/><path d="M60 62H140L150 168H50Z" fill="url(#aC)"/><rect x="56" y="48" width="88" height="18" rx="5" fill="url(#aW)"/><path d="M60 66H140L141 76H59Z" fill="#000" opacity=".08"/><circle cx="100" cy="118" r="28" fill="url(#aK)"/><text x="100" y="128" font-family="'Bricolage Grotesque','Inter',sans-serif" font-size="28" font-weight="800" fill="#fff3dc" text-anchor="middle">V8</text><g fill="url(#aK)"><ellipse cx="160" cy="150" rx="10" ry="14" transform="rotate(30 160 150)"/><ellipse cx="38" cy="156" rx="9" ry="13" transform="rotate(-25 38 156)"/></g><path d="M154 140q8 10 12 20M33 146q6 10 10 20" stroke="#fff3dc" stroke-width="2.5" fill="none" stroke-linecap="round"/></g></svg></span>
+          </a>
+        </li>
+        <li class="case case--small" style="--c:#3b6ef5">
+          <a href="https://arxiv.org/abs/2502.12982" rel="noopener">
+            <span class="case-body">
+              <span class="case-kicker">Research · 2025</span>
+              <span class="case-title">Sailor2</span>
+              <span class="case-desc">Co-authored open multilingual LLMs for South-East Asia with a regional team of contributors.</span>
+            </span>
+            <span class="case-art"><svg class="art" viewBox="0 0 200 200" aria-hidden="true" focusable="false"><circle cx="100" cy="100" r="92" fill="url(#aGlow)"/><circle cx="100" cy="100" r="78" fill="none" stroke="#ffffff" stroke-width="1.6" stroke-dasharray="1.5 7" stroke-linecap="round" opacity=".45"/><circle cx="100" cy="100" r="60" fill="#ffffff" opacity=".07"/><path d="M87.9 184.1Q89.2 189.1 94.2 190.3Q89.2 191.6 87.9 196.6Q86.7 191.6 81.7 190.3Q86.7 189.1 87.9 184.1Z" fill="#ffffff" opacity=".85"/><path d="M155.2 155.6Q156.1 159.0 159.5 159.9Q156.1 160.8 155.2 164.2Q154.4 160.8 151.0 159.9Q154.4 159.0 155.2 155.6Z" fill="#ffffff" opacity=".85"/><path d="M12.9 101.2Q13.7 104.3 16.8 105.1Q13.7 105.9 12.9 109.0Q12.1 105.9 9.0 105.1Q12.1 104.3 12.9 101.2Z" fill="#ffffff" opacity=".85"/><circle cx="101.8" cy="139.0" r="2.0" fill="#ffffff" opacity=".5"/><circle cx="144.1" cy="172.7" r="1.6" fill="#ffffff" opacity=".5"/><circle cx="152.5" cy="45.3" r="1.8" fill="#ffffff" opacity=".5"/><circle cx="100.5" cy="80.2" r="1.5" fill="#ffffff" opacity=".5"/><g class="art-fg" filter="url(#aDrop)"><circle cx="148" cy="54" r="20" fill="url(#aG)"/><line x1="100" y1="36" x2="100" y2="140" stroke="#12302a" stroke-width="5" stroke-linecap="round"/><path d="M95 54V132H46Z" fill="url(#aW)"/><path d="M105 40L105 69L123.5 69Z" fill="url(#aG)"/><path d="M105 69H123.5L142 98H105Z" fill="url(#aC)"/><path d="M105 98H142L162 132H105Z" fill="url(#aW)"/><path d="M40 140H160L144 162H56Z" fill="url(#aK)"/><path d="M18 174q14-10 28 0t28 0t28 0t28 0t28 0t28 0" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" opacity=".85"/></g></svg></span>
+          </a>
+        </li>
+        <li class="case case--wide" style="--c:#e8613c">
+          <a href="#experience">
+            <span class="case-body">
+              <span class="case-kicker">NUOS AI · 2024–2026</span>
+              <span class="case-title">Indic LLMs</span>
+              <span class="case-desc">Delivered language models for Hindi, Sanskrit and Marathi as R&amp;D engineer in Bangkok.</span>
+            </span>
+            <span class="case-art"><svg class="art" viewBox="0 0 200 200" aria-hidden="true" focusable="false"><circle cx="100" cy="100" r="92" fill="url(#aGlow)"/><circle cx="100" cy="100" r="78" fill="none" stroke="#ffffff" stroke-width="1.6" stroke-dasharray="1.5 7" stroke-linecap="round" opacity=".45"/><circle cx="100" cy="100" r="60" fill="#ffffff" opacity=".07"/><path d="M28.8 152.8Q29.9 157.2 34.4 158.3Q29.9 159.4 28.8 163.8Q27.7 159.4 23.3 158.3Q27.7 157.2 28.8 152.8Z" fill="#ffffff" opacity=".85"/><path d="M98.7 184.2Q99.4 187.0 102.2 187.7Q99.4 188.4 98.7 191.2Q98.0 188.4 95.2 187.7Q98.0 187.0 98.7 184.2Z" fill="#ffffff" opacity=".85"/><path d="M83.3 180.6Q84.4 184.8 88.6 185.9Q84.4 186.9 83.3 191.1Q82.3 186.9 78.1 185.9Q82.3 184.8 83.3 180.6Z" fill="#ffffff" opacity=".85"/><circle cx="40.7" cy="83.2" r="2.0" fill="#ffffff" opacity=".5"/><circle cx="117.4" cy="94.5" r="1.6" fill="#ffffff" opacity=".5"/><circle cx="18.9" cy="65.7" r="1.8" fill="#ffffff" opacity=".5"/><circle cx="180.0" cy="178.4" r="1.2" fill="#ffffff" opacity=".5"/><ellipse cx="100" cy="176" rx="54" ry="7" fill="#000" opacity=".14"/><g class="art-fg" filter="url(#aDrop)"><g transform="rotate(-12 50 62)"><rect x="28" y="40" width="44" height="44" rx="12" fill="url(#aC)"/><text x="50" y="72" font-family="'Noto Sans Devanagari','Kohinoor Devanagari','Devanagari Sangam MN',sans-serif" font-size="28" font-weight="700" fill="#12302a" text-anchor="middle">श</text></g><g transform="rotate(10 152 140)"><rect x="130" y="118" width="44" height="44" rx="12" fill="url(#aG)"/><text x="152" y="150" font-family="'Noto Sans Devanagari','Kohinoor Devanagari','Devanagari Sangam MN',sans-serif" font-size="28" font-weight="700" fill="#12302a" text-anchor="middle">म</text></g><rect x="52" y="52" width="96" height="96" rx="28" fill="url(#aW)"/><text x="100" y="122" font-family="'Noto Sans Devanagari','Kohinoor Devanagari','Devanagari Sangam MN',sans-serif" font-size="70" font-weight="700" fill="#12302a" text-anchor="middle">अ</text><path d="M160 34Q162.16 43.84 172 46Q162.16 48.16 160 58Q157.84 48.16 148 46Q157.84 43.84 160 34Z" fill="url(#aG)"/></g></svg></span>
+          </a>
+        </li>
+        <li class="case case--wide" style="--c:#1f5f7a">
+          <a href="#experience">
+            <span class="case-body">
+              <span class="case-kicker">Client · Tech lead</span>
+              <span class="case-title">WKM Fintech</span>
+              <span class="case-desc">Led the technical build of a fintech product in Django and Flutter, from architecture to release.</span>
+            </span>
+            <span class="case-art"><svg class="art" viewBox="0 0 200 200" aria-hidden="true" focusable="false"><circle cx="100" cy="100" r="92" fill="url(#aGlow)"/><circle cx="100" cy="100" r="78" fill="none" stroke="#ffffff" stroke-width="1.6" stroke-dasharray="1.5 7" stroke-linecap="round" opacity=".45"/><circle cx="100" cy="100" r="60" fill="#ffffff" opacity=".07"/><path d="M131.5 13.4Q132.9 18.8 138.3 20.2Q132.9 21.5 131.5 26.9Q130.2 21.5 124.8 20.2Q130.2 18.8 131.5 13.4Z" fill="#ffffff" opacity=".85"/><path d="M41.5 30.7Q42.6 35.1 47.0 36.2Q42.6 37.3 41.5 41.7Q40.4 37.3 36.0 36.2Q40.4 35.1 41.5 30.7Z" fill="#ffffff" opacity=".85"/><path d="M87.8 180.3Q88.8 184.5 93.0 185.5Q88.8 186.6 87.8 190.8Q86.7 186.6 82.5 185.5Q86.7 184.5 87.8 180.3Z" fill="#ffffff" opacity=".85"/><circle cx="154.4" cy="150.5" r="1.2" fill="#ffffff" opacity=".5"/><circle cx="118.0" cy="88.5" r="2.3" fill="#ffffff" opacity=".5"/><circle cx="144.4" cy="178.0" r="1.4" fill="#ffffff" opacity=".5"/><circle cx="99.6" cy="74.8" r="2.0" fill="#ffffff" opacity=".5"/><ellipse cx="100" cy="176" rx="54" ry="7" fill="#000" opacity=".14"/><g class="art-fg" filter="url(#aDrop)"><rect x="56" y="30" width="80" height="140" rx="16" fill="url(#aK)"/><rect x="64" y="42" width="64" height="112" rx="8" fill="url(#aC)"/><g fill="url(#aG)"><rect x="72" y="118" width="10" height="24" rx="2"/><rect x="87" y="104" width="10" height="38" rx="2"/><rect x="102" y="92" width="10" height="50" rx="2"/><rect x="117" y="76" width="10" height="66" rx="2"/></g><path d="M74 96L94 80L106 86L124 62" stroke="#12302a" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M114 60H126V72" stroke="#12302a" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/><rect x="72" y="52" width="30" height="6" rx="3" fill="url(#aK)" opacity=".25"/><circle cx="152" cy="126" r="24" fill="url(#aW)"/><circle cx="152" cy="126" r="17" fill="none" stroke="#ffcc4d" stroke-width="4"/><text x="152" y="133" font-family="'Bricolage Grotesque','Inter',sans-serif" font-size="20" font-weight="800" fill="#12302a" text-anchor="middle">Ks</text><rect x="30" y="60" width="40" height="26" rx="6" fill="url(#aW)"/><rect x="30" y="66" width="40" height="5" fill="url(#aK)" opacity=".6"/></g></svg></span>
+          </a>
+        </li>
+      </ul>
+      <div class="clients-block">
+        <p class="clients-label">Teams I've worked with</p>
+        <ul class="clients">
+        <li>Grand Royal Beverages</li>
+        <li>V8 Coffee</li>
+        <li>NUOS AI</li>
+        <li>AhinsaAI</li>
+        <li>WKM</li>
+        <li>AGI Banking</li>
+        <li>Tori Travel</li>
+        <li>Royale Mingalar Golf Club</li>
+        <li>Revoino – School of Data</li>
+        <li>BinaryLabs</li>
+        <li>Nagani Chain · Genius Coffee</li>
+        <li>Bella Food</li>
+        <li>Mae Pay Kya Mal</li>
+        <li>YayPhat</li>
+        <li>Nexus Hub</li>
+        </ul>
+      </div>
+      </div>
+    </section>
+
+    <!-- ============ Process ============ -->
+    <section class="section" id="process" aria-labelledby="process-title">
+      <div class="wrap">
+      <header class="sec-head">
+        <p class="sec-label"><span>03</span>How I work</p>
+        <h2 id="process-title">Clear communication at every step</h2>
+        <p>Clients always know what is happening, what is next and why.</p>
+      </header>
+      <ol class="steps">
+        <li class="step"><span class="step-no">Step 1</span><h3>Listen</h3><p>Start from your goals, users and limits, not from the technology.</p></li>
+        <li class="step"><span class="step-no">Step 2</span><h3>Plan</h3><p>Agree a clear scope, milestones and what “done” means, in plain language.</p></li>
+        <li class="step"><span class="step-no">Step 3</span><h3>Build</h3><p>Work in short cycles with regular demos, so there are no surprises.</p></li>
+        <li class="step"><span class="step-no">Step 4</span><h3>Deliver</h3><p>Launch, document and hand over, so your team can run it after.</p></li>
+      </ol>
+      </div>
+    </section>
+
+    <!-- ============ Now ============ -->
+    <section class="section alt" id="now" aria-labelledby="now-title">
+      <div class="wrap now-grid">
+      <header class="sec-head">
+        <p class="sec-label"><span>04</span>Right now</p>
+        <h2 id="now-title">Business development at V8 Coffee</h2>
+        <p>Mandalay, Myanmar · 2026</p>
+      </header>
+        <div class="now-card">
+          <p class="lede">Leading business development for a premium coffee brand, and leading the team that runs sales, marketing and distribution: opening new sales channels, growing the brand and bringing AI-powered workflows into daily work.</p>
+          <ul class="chips">
+            <li>Business development</li><li>Sales</li><li>Marketing</li><li>Distribution</li><li>Team leadership</li><li>AI workshop</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ About ============ -->
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="wrap about-grid">
+      <header class="sec-head">
+        <p class="sec-label"><span>05</span>About</p>
+        <h2 id="about-title">Result-oriented, from deal to delivery</h2>
+        <p>Business development, AI engineering and teaching.</p>
+      </header>
+        <div class="about">
+          <p class="lede">I'm result-oriented: I win the work, lead the team and deliver the outcome. In 8+ years I've led sales, marketing and distribution, built <strong>MyanmarGPT</strong>, co-authored <strong>Sailor2</strong>, and published two books.</p>
+          <ul class="facts">
+            <li><span>Business</span>Business development, sales &amp; team leadership</li>
+            <li><span>Technology</span>Computer vision, anomaly detection, language models &amp; full-stack</li>
+            <li><span>Teaching</span>Instructor at Revoino – School of Data, plus client bootcamps</li>
+            <li><span>Background</span>MBBS, University of Medicine, Mandalay</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Experience ============ -->
+    <section class="section alt" id="experience" aria-labelledby="experience-title">
+      <div class="wrap">
+      <header class="sec-head">
+        <p class="sec-label"><span>06</span>Experience</p>
+        <h2 id="experience-title">Deals won, teams led, products shipped</h2>
+        <p>Business development, engineering and teaching since 2018.</p>
+      </header>
+      <ol class="rows">
+        <li class="row">
+          <span class="row-year">2026–present</span>
+          <div>
+            <h3 class="row-title">Business Development Lead</h3>
+            <p class="row-sub">V8 Coffee · Mandalay, Myanmar</p>
+            <p class="row-desc">Lead business development and the team across <b>sales, marketing and distribution</b> for a premium coffee brand.</p>
+          </div>
+        </li>
+        <li class="row">
+          <span class="row-year">Present</span>
+          <div>
+            <h3 class="row-title">AI Consultant &amp; Instructor</h3>
+            <p class="row-sub">Grand Royal Beverages · Key client</p>
+            <p class="row-desc">One of my biggest clients. Two separate projects: a <b>computer vision</b> system and an <b>anomaly detection</b> system, plus training the team to use them.</p>
+          </div>
+        </li>
+        <li class="row">
+          <span class="row-year">2018–present</span>
+          <div>
+            <h3 class="row-title">Programming Instructor</h3>
+            <p class="row-sub">Revoino – School of Data · Plus client courses &amp; bootcamps</p>
+            <p class="row-desc">Instructor at <b>Revoino – School of Data</b>, still teaching today. I also run courses and bootcamps for clients such as <b>BinaryLabs</b>: Go (2018), front-end UI (2020), a Python boot camp (2022) and Python &amp; data analysis (2023).</p>
+          </div>
+        </li>
+        <li class="row">
+          <span class="row-year">Contract</span>
+          <div>
+            <h3 class="row-title">Business Development, Sales &amp; Marketing</h3>
+            <p class="row-sub">CBDO-style role · Contract</p>
+            <p class="row-desc">Own the commercial side as a fractional chief business development officer: finding opportunities, pitching and closing clients, building partnerships, and running marketing and go-to-market.</p>
+          </div>
+        </li>
+        <li class="row">
+          <span class="row-year">2024–2026</span>
+          <div>
+            <h3 class="row-title">AI &amp; Blockchain Engineer</h3>
+            <p class="row-sub">AhinsaAI · Full-time</p>
+            <p class="row-desc">Designed and delivered AI systems where machine learning meets decentralization, from concept to working product.</p>
+          </div>
+        </li>
+        <li class="row">
+          <span class="row-year">2024–2026</span>
+          <div>
+            <h3 class="row-title">R&amp;D Engineer</h3>
+            <p class="row-sub">Nuos Magicko (NUOS AI) · Bangkok, on-site</p>
+            <p class="row-desc">Delivered language models for <b>Hindi, Sanskrit and Marathi</b>, working on-site with the Bangkok research team.</p>
+          </div>
+        </li>
+        <li class="row">
+          <span class="row-year">2023–2024</span>
+          <div>
+            <h3 class="row-title">Health Educator</h3>
+            <p class="row-sub">Dreamland International School · Mandalay, part-time</p>
+            <p class="row-desc">Turned medical topics into lessons that children from Year 1 to Year 8 could follow and enjoy.</p>
+          </div>
+        </li>
+        <li class="row">
+          <span class="row-year">2022–2023</span>
+          <div>
+            <h3 class="row-title">Senior Backend Developer</h3>
+            <p class="row-sub">Nexus Hub · Full-time</p>
+            <p class="row-desc">Delivered microservice back ends (FastAPI, MySQL) for <b>Tori Travel</b> and a customer-management system for <b>Royale Mingalar Golf Club</b>.</p>
+          </div>
+        </li>
+        <li class="row">
+          <span class="row-year">2020–present</span>
+          <div>
+            <h3 class="row-title">Freelance Tech Lead</h3>
+            <p class="row-sub">Independent · Client projects</p>
+            <p class="row-desc">Client-facing lead from scope to launch: fintech for <b>WKM</b> (Django, Flutter), a stock-trading game for <b>AGI Banking</b>, election forms for <b>Mae Pay Kya Mal</b>, Unicode Myanmar PDFs for <b>Bella Food</b>, a real-time game server and Arduino radio firmware.</p>
+          </div>
+        </li>
+        <li class="row">
+          <span class="row-year">2019–2020</span>
+          <div>
+            <h3 class="row-title">Full-Stack Developer</h3>
+            <p class="row-sub">YayPhat.com · Mandalay, full-time</p>
+            <p class="row-desc">Built and ran a complete social network: MERN stack with GraphQL and Apollo, plus Nginx and Linux operations.</p>
+          </div>
+        </li>
+        <li class="row">
+          <span class="row-year">2019</span>
+          <div>
+            <h3 class="row-title">Junior Blockchain Developer</h3>
+            <p class="row-sub">Nagani Chain · Supply chain</p>
+            <p class="row-desc">Helped deliver a supply-chain blockchain explorer for <b>Genius Coffee</b> in Next.js and ethers.js.</p>
+          </div>
+        </li>
+        <li class="row">
+          <span class="row-year">2018–2019</span>
+          <div>
+            <h3 class="row-title">Developer Intern</h3>
+            <p class="row-sub">PTimeDev · Mandalay</p>
+            <p class="row-desc">Internship building an IoT back end with MQTT and Node.js.</p>
+          </div>
+        </li>
+      </ol>
+      <div class="edu" id="education">
+        <div class="edu-item"><span class="edu-k">Education</span><h3>MBBS, University of Medicine, Mandalay</h3><p>Best Research Award contributor (3rd MBBS) · President, Programming Club</p></div>
+        <div class="edu-item"><span class="edu-k">Award · 2016</span><h3>Top 20, Myanmar Maths Olympiad</h3><p>One of the top 20 national champions</p></div>
+        <div class="edu-item"><span class="edu-k">Certificates</span><h3>Computer Vision · IoT · Java</h3><p>Simbolo AI (2023) · MCPA (2018) · INet University (2016)</p></div>
+      </div>
+      </div>
+    </section>
+
+    <!-- ============ Research ============ -->
+    <section class="section" id="research" aria-labelledby="research-title">
+      <div class="wrap">
+      <header class="sec-head">
+        <p class="sec-label"><span>07</span>Research</p>
+        <h2 id="research-title">Published work on multilingual LLMs</h2>
+        <p>Open models for the languages of South-East Asia.</p>
+      </header>
+      <article class="paper" style="--c:#3b6ef5" itemscope itemtype="https://schema.org/ScholarlyArticle">
+        <div class="paper-art"><svg class="art" viewBox="0 0 200 200" aria-hidden="true" focusable="false"><circle cx="100" cy="100" r="92" fill="url(#aGlow)"/><circle cx="100" cy="100" r="78" fill="none" stroke="#ffffff" stroke-width="1.6" stroke-dasharray="1.5 7" stroke-linecap="round" opacity=".45"/><circle cx="100" cy="100" r="60" fill="#ffffff" opacity=".07"/><path d="M87.9 184.1Q89.2 189.1 94.2 190.3Q89.2 191.6 87.9 196.6Q86.7 191.6 81.7 190.3Q86.7 189.1 87.9 184.1Z" fill="#ffffff" opacity=".85"/><path d="M155.2 155.6Q156.1 159.0 159.5 159.9Q156.1 160.8 155.2 164.2Q154.4 160.8 151.0 159.9Q154.4 159.0 155.2 155.6Z" fill="#ffffff" opacity=".85"/><path d="M12.9 101.2Q13.7 104.3 16.8 105.1Q13.7 105.9 12.9 109.0Q12.1 105.9 9.0 105.1Q12.1 104.3 12.9 101.2Z" fill="#ffffff" opacity=".85"/><circle cx="101.8" cy="139.0" r="2.0" fill="#ffffff" opacity=".5"/><circle cx="144.1" cy="172.7" r="1.6" fill="#ffffff" opacity=".5"/><circle cx="152.5" cy="45.3" r="1.8" fill="#ffffff" opacity=".5"/><circle cx="100.5" cy="80.2" r="1.5" fill="#ffffff" opacity=".5"/><g class="art-fg" filter="url(#aDrop)"><circle cx="148" cy="54" r="20" fill="url(#aG)"/><line x1="100" y1="36" x2="100" y2="140" stroke="#12302a" stroke-width="5" stroke-linecap="round"/><path d="M95 54V132H46Z" fill="url(#aW)"/><path d="M105 40L105 69L123.5 69Z" fill="url(#aG)"/><path d="M105 69H123.5L142 98H105Z" fill="url(#aC)"/><path d="M105 98H142L162 132H105Z" fill="url(#aW)"/><path d="M40 140H160L144 162H56Z" fill="url(#aK)"/><path d="M18 174q14-10 28 0t28 0t28 0t28 0t28 0t28 0" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" opacity=".85"/></g></svg></div>
+        <div>
+          <p class="paper-k">Co-author · arXiv:2502.12982 · 2025</p>
+          <h3 itemprop="headline"><a href="https://arxiv.org/abs/2502.12982" rel="noopener">Sailor2: Sailing in South-East Asia with Inclusive Multilingual LLMs</a></h3>
+          <p class="paper-authors">L. Dou, Q. Liu, F. Zhou, C. Chen, Z. Wang, Z. Jin, Z. Liu, T. Zhu, C. Du, P. Yang, … <strong>Min Si Thu</strong>, et al.</p>
+          <p>A family of open multilingual language models for South-East Asian languages, including Burmese, built with a community of contributors across the region.</p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="https://arxiv.org/abs/2502.12982" rel="noopener">Read the paper <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            <a class="btn btn-ghost" href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=VE9hhiMAAAAJ&amp;citation_for_view=VE9hhiMAAAAJ:9yKSN-GCB0IC" rel="noopener">Google Scholar</a>
+          </div>
+        </div>
+      </article>
+      </div>
+    </section>
+
+    <!-- ============ Books ============ -->
+    <section class="section alt" id="books" aria-labelledby="books-title">
+      <div class="wrap">
+      <header class="sec-head">
+        <p class="sec-label"><span>08</span>Books</p>
+        <h2 id="books-title">Published books</h2>
+        <p>Writing that makes technology and languages accessible, published on Leanpub.</p>
+      </header>
+      <ul class="books">
+        <li class="book" style="--c:#4a56d6">
+          <a href="https://leanpub.com/web3culture" rel="noopener">
+            <span class="book-cover" aria-hidden="true">
+              <span class="book-art"><svg class="art" viewBox="0 0 200 200" aria-hidden="true" focusable="false"><circle cx="100" cy="100" r="92" fill="url(#aGlow)"/><circle cx="100" cy="100" r="78" fill="none" stroke="#ffffff" stroke-width="1.6" stroke-dasharray="1.5 7" stroke-linecap="round" opacity=".45"/><circle cx="100" cy="100" r="60" fill="#ffffff" opacity=".07"/><path d="M135.3 14.9Q136.5 19.6 141.2 20.8Q136.5 22.0 135.3 26.7Q134.1 22.0 129.4 20.8Q134.1 19.6 135.3 14.9Z" fill="#ffffff" opacity=".85"/><path d="M20.9 129.3Q22.1 134.5 27.3 135.8Q22.1 137.0 20.9 142.2Q19.6 137.0 14.4 135.8Q19.6 134.5 20.9 129.3Z" fill="#ffffff" opacity=".85"/><path d="M11.4 85.7Q12.6 90.7 17.6 92.0Q12.6 93.2 11.4 98.2Q10.1 93.2 5.1 92.0Q10.1 90.7 11.4 85.7Z" fill="#ffffff" opacity=".85"/><circle cx="31.5" cy="62.2" r="2.1" fill="#ffffff" opacity=".5"/><circle cx="57.6" cy="84.4" r="1.3" fill="#ffffff" opacity=".5"/><circle cx="117.0" cy="124.6" r="2.4" fill="#ffffff" opacity=".5"/><circle cx="115.6" cy="119.5" r="2.1" fill="#ffffff" opacity=".5"/><g class="art-fg" filter="url(#aDrop)"><path d="M62 70L138 70M62 70L100 136M138 70L100 136" stroke="#fff" stroke-width="5" stroke-dasharray="2 9" stroke-linecap="round" opacity=".8"/><polygon points="86.2,56.0 86.2,84.0 62.0,98.0 37.8,84.0 37.8,56.0 62.0,42.0" fill="url(#aW)" /><polygon points="162.2,56.0 162.2,84.0 138.0,98.0 113.8,84.0 113.8,56.0 138.0,42.0" fill="url(#aC)" /><polygon points="126.0,121.0 126.0,151.0 100.0,166.0 74.0,151.0 74.0,121.0 100.0,106.0" fill="url(#aG)" /><path d="M52 70h20M62 60v20" stroke="#12302a" stroke-width="5" stroke-linecap="round"/><path d="M128 62h20v16h-20z" fill="none" stroke="#12302a" stroke-width="4.5" stroke-linejoin="round"/><path d="M133 62v-5a5 5 0 0 1 10 0v5" fill="none" stroke="#12302a" stroke-width="4.5"/><text x="100" y="148" font-family="'Bricolage Grotesque','Inter',sans-serif" font-size="34" font-weight="800" fill="#12302a" text-anchor="middle">3</text></g></svg></span>
+              <span class="book-cover-title">Web 3 Culture</span>
+              <span class="book-cover-author">Min Si Thu</span>
+            </span>
+            <span class="book-body">
+              <span class="book-meta">In Burmese</span>
+              <span class="book-title">Web 3 Culture</span>
+              <span class="book-alt" lang="my">Web 3 ယဉ်ကျေးမှု</span>
+              <span class="book-desc">A plain-language guide to Web3 for everyone, not only coders: blockchain, cryptocurrency, NFTs, decentralization, DAOs and cryptography, so readers become creators rather than easy targets.</span>
+              <span class="book-link">Read on Leanpub <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            </span>
+          </a>
+        </li>
+        <li class="book" style="--c:#2c8a8a">
+          <a href="https://leanpub.com/tedim-english-burmese-handbook" rel="noopener">
+            <span class="book-cover" aria-hidden="true">
+              <span class="book-art"><svg class="art" viewBox="0 0 200 200" aria-hidden="true" focusable="false"><circle cx="100" cy="100" r="92" fill="url(#aGlow)"/><circle cx="100" cy="100" r="78" fill="none" stroke="#ffffff" stroke-width="1.6" stroke-dasharray="1.5 7" stroke-linecap="round" opacity=".45"/><circle cx="100" cy="100" r="60" fill="#ffffff" opacity=".07"/><path d="M163.3 35.3Q164.5 40.2 169.5 41.5Q164.5 42.7 163.3 47.7Q162.1 42.7 157.1 41.5Q162.1 40.2 163.3 35.3Z" fill="#ffffff" opacity=".85"/><path d="M157.1 37.4Q158.0 41.1 161.7 42.1Q158.0 43.0 157.1 46.7Q156.1 43.0 152.4 42.1Q156.1 41.1 157.1 37.4Z" fill="#ffffff" opacity=".85"/><path d="M184.5 77.8Q185.8 83.0 191.0 84.3Q185.8 85.6 184.5 90.9Q183.2 85.6 178.0 84.3Q183.2 83.0 184.5 77.8Z" fill="#ffffff" opacity=".85"/><circle cx="71.4" cy="32.7" r="1.9" fill="#ffffff" opacity=".5"/><circle cx="16.9" cy="144.6" r="1.3" fill="#ffffff" opacity=".5"/><circle cx="138.4" cy="118.0" r="1.5" fill="#ffffff" opacity=".5"/><circle cx="113.4" cy="116.1" r="1.2" fill="#ffffff" opacity=".5"/><g class="art-fg" filter="url(#aDrop)"><rect x="26" y="34" width="78" height="44" rx="16" fill="url(#aW)"/><path d="M35.84 76L53.84 100L61.84 76Z" fill="url(#aW)"/><text x="65" y="63" font-family="'Bricolage Grotesque','Inter',sans-serif" font-size="20" font-weight="800" fill="#12302a" text-anchor="middle">Tedim</text><rect x="98" y="64" width="78" height="44" rx="16" fill="url(#aC)"/><path d="M142.16 106L148.16 130L168.16 106Z" fill="url(#aC)"/><text x="137" y="93" font-family="'Bricolage Grotesque','Inter',sans-serif" font-size="18" font-weight="800" fill="#12302a" text-anchor="middle">English</text><rect x="34" y="102" width="82" height="44" rx="16" fill="url(#aG)"/><path d="M44.96 144L62.96 168L70.96000000000001 144Z" fill="url(#aG)"/><text x="75" y="131" font-family="'Noto Sans Myanmar','Myanmar Sangam MN','Padauk',sans-serif" font-size="19" font-weight="700" fill="#12302a" text-anchor="middle">မြန်မာ</text><g transform="translate(150 150)"><path d="M-18 -6L-14 -24L-4 -12ZM18 -6L14 -24L4 -12Z" fill="url(#aW)"/><circle r="18" fill="url(#aW)"/><circle cx="-6" cy="-2" r="2.6" fill="url(#aK)"/><circle cx="6" cy="-2" r="2.6" fill="url(#aK)"/><path d="M-3 5h6l-3 3Z" fill="url(#aK)"/><path d="M-20 4h-10M-20 9h-9M20 4h10M20 9h9" stroke="#12302a" stroke-width="1.6" opacity=".5"/></g></g></svg></span>
+              <span class="book-cover-title">Tedim-English-Burmese Handbook</span>
+              <span class="book-cover-author">Min Si Thu</span>
+            </span>
+            <span class="book-body">
+              <span class="book-meta">Tedim · English · Burmese · with Thang Gin &amp; James</span>
+              <span class="book-title">Tedim-English-Burmese Handbook</span>
+              <span class="book-alt" lang="my">တီးတိန်-အင်္ဂလိပ်-မြန်မာ လက်စွဲ</span>
+              <span class="book-desc">A trilingual handbook to help preserve the endangered Tedim Chin language: numbers, vocabulary, greetings, conversations, essays and the story “Milo The Cat”.</span>
+              <span class="book-link">Read on Leanpub <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            </span>
+          </a>
+        </li>
+      </ul>
+      <p class="more-link"><a class="btn btn-ghost" href="https://leanpub.com/u/minsithu" rel="noopener">Author page on Leanpub <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></p>
+      </div>
+    </section>
+
+    <!-- ============ Projects ============ -->
+    <section class="section" id="projects" aria-labelledby="projects-title">
+      <div class="wrap">
+      <header class="sec-head">
+        <p class="sec-label"><span>09</span>Project library</p>
+        <h2 id="projects-title">24 open-source projects, by theme</h2>
+        <p>Models, datasets and tools anyone can use, grouped by the problem they solve.</p>
+      </header>
+      <ul class="group-nav" aria-label="Project groups">
+        <li><a href="#g-language">Language AI <span>6</span></a></li>
+        <li><a href="#g-vision">Voice &amp; Vision <span>4</span></a></li>
+        <li><a href="#g-health">Health Data <span>4</span></a></li>
+        <li><a href="#g-knowledge">Open Knowledge <span>4</span></a></li>
+        <li><a href="#g-platforms">Platforms &amp; Tools <span>6</span></a></li>
+      </ul>
+      <div class="group" id="g-language">
+        <header class="group-head">
+          <h3 class="group-title">Language AI</h3>
+          <p>Models that understand Burmese, Thai and more</p>
+          <span class="group-count">6 projects</span>
+        </header>
+        <ul class="tiles">
+            <li class="tile" style="--c:#3b6ef5">
+              <a href="https://huggingface.co/jojo-ai-mst/BurmeseBert" rel="noopener">
+                <span class="tile-art"><svg class="art" viewBox="0 0 200 200" aria-hidden="true" focusable="false"><circle cx="100" cy="100" r="92" fill="url(#aGlow)"/><circle cx="100" cy="100" r="78" fill="none" stroke="#ffffff" stroke-width="1.6" stroke-dasharray="1.5 7" stroke-linecap="round" opacity=".45"/><circle cx="100" cy="100" r="60" fill="#ffffff" opacity=".07"/><path d="M119.2 8.0Q120.2 12.0 124.2 13.0Q120.2 14.1 119.2 18.1Q118.2 14.1 114.1 13.0Q118.2 12.0 119.2 8.0Z" fill="#ffffff" opacity=".85"/><path d="M174.0 141.7Q175.1 146.2 179.6 147.3Q175.1 148.5 174.0 153.0Q172.8 148.5 168.3 147.3Q172.8 146.2 174.0 141.7Z" fill="#ffffff" opacity=".85"/><path d="M86.8 11.4Q88.0 16.2 92.7 17.4Q88.0 18.5 86.8 23.3Q85.6 18.5 80.8 17.4Q85.6 16.2 86.8 11.4Z" fill="#ffffff" opacity=".85"/><circle cx="119.1" cy="75.6" r="1.4" fill="#ffffff" opacity=".5"/><circle cx="126.5" cy="29.6" r="1.7" fill="#ffffff" opacity=".5"/><circle cx="115.2" cy="178.7" r="1.9" fill="#ffffff" opacity=".5"/><circle cx="87.2" cy="59.8" r="2.2" fill="#ffffff" opacity=".5"/><ellipse cx="100" cy="176" rx="54" ry="7" fill="#000" opacity=".14"/><g class="art-fg" filter="url(#aDrop)"><path d="M46 64L100 50M46 64L100 84M46 64L100 116M46 64L100 150M46 100L100 50M46 100L100 84M46 100L100 116M46 100L100 150M46 136L100 50M46 136L100 84M46 136L100 116M46 136L100 150M100 50L154 80M100 50L154 120M100 84L154 80M100 84L154 120M100 116L154 80M100 116L154 120M100 150L154 80M100 150L154 120" stroke="#fff" stroke-width="2.5" opacity=".55"/><circle cx="46" cy="64" r="11" fill="url(#aW)"/><circle cx="46" cy="100" r="11" fill="url(#aW)"/><circle cx="46" cy="136" r="11" fill="url(#aW)"/><circle cx="100" cy="50" r="11" fill="url(#aG)"/><circle cx="100" cy="84" r="11" fill="url(#aG)"/><circle cx="100" cy="116" r="11" fill="url(#aG)"/><circle cx="100" cy="150" r="11" fill="url(#aG)"/><circle cx="154" cy="80" r="11" fill="url(#aW)"/><circle cx="154" cy="120" r="11" fill="url(#aW)"/><circle cx="154" cy="80" r="5" fill="url(#aK)"/><circle cx="154" cy="120" r="5" fill="url(#aK)"/><rect x="24" y="22" width="48" height="24" rx="12" fill="url(#aC)"/><text x="48" y="40" font-family="'Bricolage Grotesque','Inter',sans-serif" font-size="16" font-weight="800" fill="#12302a" text-anchor="middle">BERT</text></g></svg></span>
+                <span class="tile-cat">Model</span>
+                <span class="tile-name">BurmeseBert</span>
+                <span class="tile-desc">BERT encoder for Burmese text</span>
+                
+              </a>
+            </li>
+            <li class="tile" style="--c:#e0a420">
+              <a href="https://huggingface.co/jojo-ai-mst/MyanmarGPT-GrokMaths" rel="noopener">
+                <span class="tile-art"><svg class="art" viewBox="0 0 200 200" aria-hidden="true" focusable="false"><circle cx="100" cy="100" r="92" fill="url(#aGlow)"/><circle cx="100" cy="100" r="78" fill="none" stroke="#ffffff" stroke-width="1.6" stroke-dasharray="1.5 7" stroke-linecap="round" opacity=".45"/><circle cx="100" cy="100" r="60" fill="#ffffff" opacity=".07"/><path d="M18.2 79.8Q19.4 84.5 24.1 85.7Q19.4 86.9 18.2 91.6Q17.1 86.9 12.3 85.7Q17.1 84.5 18.2 79.8Z" fill="#ffffff" opacity=".85"/><path d="M189.1 86.1Q189.8 88.9 192.7 89.7Q189.8 90.4 189.1 93.3Q188.4 90.4 185.5 89.7Q188.4 88.9 189.1 86.1Z" fill="#ffffff" opacity=".85"/><path d="M84.7 182.7Q85.7 186.6 89.6 187.5Q85.7 188.5 84.7 192.4Q83.7 188.5 79.8 187.5Q83.7 186.6 84.7 182.7Z" fill="#ffffff" opacity=".85"/><circle cx="121.8" cy="51.6" r="1.3" fill="#ffffff" opacity=".5"/><circle cx="145.6" cy="119.2" r="1.3" fill="#ffffff" opacity=".5"/><circle cx="124.4" cy="174.1" r="1.9" fill="#ffffff" opacity=".5"/><circle cx="105.8" cy="53.2" r="2.1" fill="#ffffff" opacity=".5"/><ellipse cx="100" cy="176" rx="54" ry="7" fill="#000" opacity=".14"/><g class="art-fg" filter="url(#aDrop)"><rect x="36" y="36" width="128" height="128" rx="14" fill="url(#aW)"/><path d="M56 48V152M76 48V152M96 48V152M116 48V152M136 48V152M156 48V152M48 56H152M48 76H152M48 96H152M48 116H152M48 136H152M48 156H152" stroke="#12302a" stroke-width="1.5" opacity=".1"/><path d="M48 146C82 146 96 66 152 58" stroke="#ffcc4d" stroke-width="6" fill="none" stroke-linecap="round"/><text x="76" y="96" font-family="'Bricolage Grotesque','Inter',sans-serif" font-size="46" font-weight="800" fill="#12302a" text-anchor="middle">Σ</text><text x="136" y="136" font-family="Georgia,serif" font-size="34" font-weight="700" fill="#12302a" text-anchor="middle">π</text></g></svg></span>
+                <span class="tile-cat">Model</span>
+                <span class="tile-name">GrokMaths</span>
+                <span class="tile-desc">MyanmarGPT tuned for maths</span>
+                
+              </a>
+            </li>
+            <li class="tile" style="--c:#2c8a8a">
+              <a href="https://github.com/MinSiThu/thai-opt350m" rel="noopener">
+                <span class="tile-art"><svg class="art" viewBox="0 0 200 200" aria-hidden="true" focusable="false"><circle cx="100" cy="100" r="92" fill="url(#aGlow)"/><circle cx="100" cy="100" r="78" fill="none" stroke="#ffffff" stroke-width="1.6" stroke-dasharray="1.5 7" stroke-linecap="round" opacity=".45"/><circle cx="100" cy="100" r="60" fill="#ffffff" opacity=".07"/><path d="M39.9 158.6Q41.2 163.5 46.1 164.8Q41.2 166.0 39.9 171.0Q38.7 166.0 33.7 164.8Q38.7 163.5 39.9 158.6Z" fill="#ffffff" opacity=".85"/><path d="M111.4 11.9Q112.7 17.1 117.9 18.4Q112.7 19.7 111.4 24.9Q110.1 19.7 104.9 18.4Q110.1 17.1 111.4 11.9Z" fill="#ffffff" opacity=".85"/><path d="M54.7 18.7Q55.7 22.4 59.3 23.3Q55.7 24.2 54.7 27.9Q53.8 24.2 50.1 23.3Q53.8 22.4 54.7 18.7Z" fill="#ffffff" opacity=".85"/><circle cx="180.1" cy="97.2" r="2.0" fill="#ffffff" opacity=".5"/><circle cx="110.3" cy="79.4" r="1.4" fill="#ffffff" opacity=".5"/><circle cx="146.9" cy="89.3" r="1.8" fill="#ffffff" opacity=".5"/><circle cx="16.5" cy="56.7" r="1.4" fill="#ffffff" opacity=".5"/><ellipse cx="100" cy="176" rx="54" ry="7" fill="#000" opacity=".14"/><g class="art-fg" filter="url(#aDrop)"><rect x="38" y="42" width="124" height="96" rx="28" fill="url(#aW)"/><path d="M60.72 136L78.72 160L86.72 136Z" fill="url(#aW)"/><text x="100" y="112" font-family="'Noto Sans Thai','Thonburi',sans-serif" font-size="70" font-weight="700" fill="#12302a" text-anchor="middle">ก</text><rect x="110" y="124" width="62" height="28" rx="14" fill="url(#aG)"/><text x="141" y="144" font-family="'Bricolage Grotesque','Inter',sans-serif" font-size="17" font-weight="800" fill="#12302a" text-anchor="middle">350M</text></g></svg></span>
+                <span class="tile-cat">Model</span>
+                <span class="tile-name">thai-opt350m</span>
+                <span class="tile-desc">Generative model for Thai</span>
+                <span class="tile-meta">★ 6</span>
+              </a>
+            </li>
+            <li class="tile" style="--c:#3a9d8f">
+              <a href="https://huggingface.co/jojo-ai-mst/thai-opt350m-instruct" rel="noopener">
+                <span class="tile-art"><svg class="art" viewBox="0 0 200 200" aria-hidden="true" focusable="false"><circle cx="100" cy="100" r="92" fill="url(#aGlow)"/><circle cx="100" cy="100" r="78" fill="none" stroke="#ffffff" stroke-width="1.6" stroke-dasharray="1.5 7" stroke-linecap="round" opacity=".45"/><circle cx="100" cy="100" r="60" fill="#ffffff" opacity=".07"/><path d="M10.8 80.4Q12.2 85.9 17.6 87.3Q12.2 88.7 10.8 94.2Q9.4 88.7 3.9 87.3Q9.4 85.9 10.8 80.4Z" fill="#ffffff" opacity=".85"/><path d="M125.9 16.3Q127.3 21.8 132.8 23.2Q127.3 24.6 125.9 30.1Q124.6 24.6 119.1 23.2Q124.6 21.8 125.9 16.3Z" fill="#ffffff" opacity=".85"/><path d="M14.6 85.0Q15.4 88.2 18.6 89.1Q15.4 89.9 14.6 93.1Q13.8 89.9 10.6 89.1Q13.8 88.2 14.6 85.0Z" fill="#ffffff" opacity=".85"/><circle cx="94.2" cy="171.0" r="1.8" fill="#ffffff" opacity=".5"/><circle cx="96.9" cy="105.3" r="1.7" fill="#ffffff" opacity=".5"/><circle cx="153.2" cy="134.4" r="1.9" fill="#ffffff" opacity=".5"/><circle cx="117.8" cy="53.4" r="2.2" fill="#ffffff" opacity=".5"/><ellipse cx="100" cy="176" rx="54" ry="7" fill="#000" opacity=".14"/><g class="art-fg" filter="url(#aDrop)"><rect x="44" y="40" width="108" height="126" rx="14" fill="url(#aW)"/><circle cx="66" cy="74" r="10" fill="url(#aG)"/><path d="M61 74l4 4 7-8" stroke="#12302a" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/><rect x="84" y="70" width="52" height="8" rx="4" fill="url(#aK)" opacity=".22"/><circle cx="66" cy="104" r="10" fill="url(#aG)"/><path d="M61 104l4 4 7-8" stroke="#12302a" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/><rect x="84" y="100" width="40" height="8" rx="4" fill="url(#aK)" opacity=".22"/><circle cx="66" cy="134" r="10" fill="url(#aG)"/><path d="M61 134l4 4 7-8" stroke="#12302a" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/><rect x="84" y="130" width="48" height="8" rx="4" fill="url(#aK)" opacity=".22"/><circle cx="152" cy="44" r="24" fill="url(#aC)"/><text x="152" y="54" font-family="'Noto Sans Thai','Thonburi',sans-serif" font-size="28" font-weight="700" fill="#12302a" text-anchor="middle">ก</text></g></svg></span>
+                <span class="tile-cat">Model</span>
+                <span class="tile-name">Thai Instruct</span>
+                <span class="tile-desc">Instruction-tuned Thai model</span>
+                
+              </a>
+            </li>
+            <li class="tile" style="--c:#5a7d4f">
+              <a href="https://github.com/MinSiThu/Tedim-Markov-Chain" rel="noopener">
+                <span class="tile-art"><svg class="art" viewBox="0 0 200 200" aria-hidden="true" focusable="false"><circle cx="100" cy="100" r="92" fill="url(#aGlow)"/><circle cx="100" cy="100" r="78" fill="none" stroke="#ffffff" stroke-width="1.6" stroke-dasharray="1.5 7" stroke-linecap="round" opacity=".45"/><circle cx="100" cy="100" r="60" fill="#ffffff" opacity=".07"/><path d="M133.4 16.3Q134.6 21.2 139.5 22.5Q134.6 23.7 133.4 28.6Q132.2 23.7 127.2 22.5Q132.2 21.2 133.4 16.3Z" fill="#ffffff" opacity=".85"/><path d="M74.0 178.0Q75.0 181.9 78.9 182.8Q75.0 183.8 74.0 187.7Q73.0 183.8 69.1 182.8Q73.0 181.9 74.0 178.0Z" fill="#ffffff" opacity=".85"/><path d="M77.9 8.3Q78.8 11.5 82.0 12.3Q78.8 13.2 77.9 16.4Q77.1 13.2 73.9 12.3Q77.1 11.5 77.9 8.3Z" fill="#ffffff" opacity=".85"/><circle cx="151.8" cy="86.8" r="1.5" fill="#ffffff" opacity=".5"/><circle cx="43.0" cy="59.0" r="2.4" fill="#ffffff" opacity=".5"/><circle cx="114.9" cy="168.4" r="1.9" fill="#ffffff" opacity=".5"/><circle cx="17.2" cy="173.5" r="2.3" fill="#ffffff" opacity=".5"/><ellipse cx="100" cy="176" rx="54" ry="7" fill="#000" opacity=".14"/><g class="art-fg" filter="url(#aDrop)"><g fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"><path d="M84 62Q100 46 116 62"/><path d="M146 92Q146 120 120 132"/><path d="M80 132Q54 120 54 92"/></g><g fill="url(#aW)"><path d="M116 62l-10 -1 6 -8Z"/><path d="M120 132l7 -8 2 10Z"/><path d="M54 92l-5 9 -4 -9Z"/></g><circle cx="62" cy="72" r="24" fill="url(#aW)"/><circle cx="138" cy="72" r="24" fill="url(#aC)"/><circle cx="100" cy="142" r="24" fill="url(#aG)"/><text x="62" y="82" font-family="'Bricolage Grotesque','Inter',sans-serif" font-size="28" font-weight="800" fill="#12302a" text-anchor="middle">T</text><text x="138" y="82" font-family="'Bricolage Grotesque','Inter',sans-serif" font-size="28" font-weight="800" fill="#12302a" text-anchor="middle">D</text><text x="100" y="152" font-family="'Bricolage Grotesque','Inter',sans-serif" font-size="28" font-weight="800" fill="#12302a" text-anchor="middle">M</text></g></svg></span>
+                <span class="tile-cat">NLP</span>
+                <span class="tile-name">Tedim Markov</span>
+                <span class="tile-desc">Text model for Tedim Chin</span>
+                
+              </a>
+            </li>
+            <li class="tile" style="--c:#4a56d6">
+              <a href="https://github.com/MinSiThu/Multilanguage-RolePlay-Datasets" rel="noopener">
+                <span class="tile-art"><svg class="art" viewBox="0 0 200 200" aria-hidden="true" focusable="false"><circle cx="100" cy="100" r="92" fill="url(#aGlow)"/><circle cx="100" cy="100" r="78" fill="none" stroke="#ffffff" stroke-width="1.6" stroke-dasharray="1.5 7" stroke-linecap="round" opacity=".45"/><circle cx="100" cy="100" r="60" fill="#ffffff" opacity=".07"/><path d="M40.2 147.2Q41.5 152.5 46.8 153.9Q41.5 155.2 40.2 160.5Q38.9 155.2 33.6 153.9Q38.9 152.5 40.2 147.2Z" fill="#ffffff" opacity=".85"/><path d="M30.9 138.6Q32.0 143.0 36.4 144.1Q32.0 145.2 30.9 149.6Q29.8 145.2 25.4 144.1Q29.8 143.0 30.9 138.6Z" fill="#ffffff" opacity=".85"/><path d="M107.0 175.9Q108.3 181.3 113.7 182.6Q108.3 184.0 107.0 189.3Q105.6 184.0 100.3 182.6Q105.6 181.3 107.0 175.9Z" fill="#ffffff" opacity=".85"/><circle cx="40.7" cy="106.6" r="1.5" fill="#ffffff" opacity=".5"/><circle cx="140.3" cy="86.0" r="1.9" fill="#ffffff" opacity=".5"/><circle cx="51.4" cy="59.7" r="1.8" fill="#ffffff" opacity=".5"/><circle cx="96.4" cy="89.8" r="2.2" fill="#ffffff" opacity=".5"/><ellipse cx="100" cy="176" rx="54" ry="7" fill="#000" opacity=".14"/><g class="art-fg" filter="url(#aDrop)"><rect x="26" y="40" width="92" height="60" rx="22" fill="url(#aW)"/><path d="M39.760000000000005 98L57.760000000000005 122L65.76 98Z" fill="url(#aW)"/><text x="72" y="80" font-family="'Bricolage Grotesque','Inter',sans-serif" font-size="28" font-weight="800" fill="#12302a" text-anchor="middle">Hi!</text><rect x="84" y="98" width="92" height="60" rx="22" fill="url(#aG)"/><path d="M138.24 156L144.24 180L164.24 156Z" fill="url(#aG)"/><text x="130" y="138" font-family="'Bricolage Grotesque','Inter',sans-serif" font-size="30" font-weight="800" fill="#12302a" text-anchor="middle">30+</text><rect x="126" y="34" width="50" height="32" rx="14" fill="url(#aC)"/><g fill="url(#aK)" opacity=".5"><circle cx="140" cy="50" r="3.5"/><circle cx="151" cy="50" r="3.5"/><circle cx="162" cy="50" r="3.5"/></g></g></svg></span>
+                <span class="tile-cat">Dataset</span>
+                <span class="tile-name">Role-Play 30+</span>
+                <span class="tile-desc">Conversation data in 30+ languages</span>
+                <span class="tile-meta">★ 8</span>
+              </a>
+            </li>
+        </ul>
+      </div>
+      <div class="group" id="g-vision">
+        <header class="group-head">
+          <h3 class="group-title">Voice &amp; Vision</h3>
+          <p>AI that listens, sees and works on a phone</p>
+          <span class="group-count">4 projects</span>
+        </header>
+        <ul class="tiles">
+            <li class="tile" style="--c:#d94b8c">
+              <a href="https://github.com/MinSiThu/burmese-voice" rel="noopener">
+                <span class="tile-art"><svg class="art" viewBox="0 0 200 200" aria-hidden="true" focusable="false"><circle cx="100" cy="100" r="92" fill="url(#aGlow)"/><circle cx="100" cy="100" r="78" fill="none" stroke="#ffffff" stroke-width="1.6" stroke-dasharray="1.5 7" stroke-linecap="round" opacity=".45"/><circle cx="100" cy="100" r="60" fill="#ffffff" opacity=".07"/><path d="M130.1 176.8Q131.1 180.8 135.2 181.8Q131.1 182.8 130.1 186.8Q129.1 182.8 125.1 181.8Q129.1 180.8 130.1 176.8Z" fill="#ffffff" opacity=".85"/><path d="M34.5 42.6Q35.4 46.5 39.4 47.5Q35.4 48.5 34.5 52.5Q33.5 48.5 29.5 47.5Q33.5 46.5 34.5 42.6Z" fill="#ffffff" opacity=".85"/><path d="M19.6 106.9Q21.0 112.3 26.3 113.6Q21.0 114.9 19.6 120.3Q18.3 114.9 13.0 113.6Q18.3 112.3 19.6 106.9Z" fill="#ffffff" opacity=".85"/><circle cx="89.1" cy="36.1" r="1.9" fill="#ffffff" opacity=".5"/><circle cx="84.8" cy="142.4" r="1.4" fill="#ffffff" opacity=".5"/><circle cx="100.3" cy="66.1" r="2.1" fill="#ffffff" opacity=".5"/><circle cx="36.6" cy="120.5" r="1.3" fill="#ffffff" opacity=".5"/><ellipse cx="100" cy="176" rx="54" ry="7" fill="#000" opacity=".14"/><g class="art-fg" filter="url(#aDrop)"><g fill="none" stroke-linecap="round"><path d="M50 72q-12 24 0 48M150 72q12 24 0 48" stroke="#ffcc4d" stroke-width="7"/><path d="M34 60q-20 36 0 72M166 60q20 36 0 72" stroke="#ffcc4d" stroke-width="6" opacity=".55"/><path d="M66 100a34 34 0 0 0 68 0" stroke="#fff" stroke-width="8"/><path d="M100 134V154M80 156H120" stroke="#fff" stroke-width="8"/></g><rect x="78" y="36" width="44" height="80" rx="22" fill="url(#aW)"/><path d="M88 58H112M88 70H112M88 82H112" stroke="#12302a" stroke-width="4" stroke-linecap="round" opacity=".25"/></g></svg></span>
+                <span class="tile-cat">Voice</span>
+                <span class="tile-name">burmese-voice</span>
+                <span class="tile-desc">Voice commands in Burmese, in the browser</span>
+                <span class="tile-meta">★ 21</span>
+              </a>
+            </li>
+            <li class="tile" style="--c:#3e8a3a">
+              <a href="https://huggingface.co/jojo-ai-mst/mm-deepsnake-v2" rel="noopener">
+                <span class="tile-art"><svg class="art" viewBox="0 0 200 200" aria-hidden="true" focusable="false"><circle cx="100" cy="100" r="92" fill="url(#aGlow)"/><circle cx="100" cy="100" r="78" fill="none" stroke="#ffffff" stroke-width="1.6" stroke-dasharray="1.5 7" stroke-linecap="round" opacity=".45"/><circle cx="100" cy="100" r="60" fill="#ffffff" opacity=".07"/><path d="M122.8 176.6Q123.6 179.8 126.8 180.6Q123.6 181.4 122.8 184.5Q122.0 181.4 118.8 180.6Q122.0 179.8 122.8 176.6Z" fill="#ffffff" opacity=".85"/><path d="M55.1 26.3Q56.0 29.5 59.2 30.3Q56.0 31.1 55.1 34.4Q54.3 31.1 51.1 30.3Q54.3 29.5 55.1 26.3Z" fill="#ffffff" opacity=".85"/><path d="M64.8 21.4Q65.8 25.3 69.7 26.2Q65.8 27.2 64.8 31.1Q63.9 27.2 60.0 26.2Q63.9 25.3 64.8 21.4Z" fill="#ffffff" opacity=".85"/><circle cx="54.3" cy="148.0" r="2.3" fill="#ffffff" opacity=".5"/><circle cx="17.4" cy="61.3" r="1.2" fill="#ffffff" opacity=".5"/><circle cx="112.0" cy="87.9" r="2.1" fill="#ffffff" opacity=".5"/><circle cx="25.0" cy="78.8" r="1.4" fill="#ffffff" opacity=".5"/><ellipse cx="100" cy="176" rx="54" ry="7" fill="#000" opacity=".14"/><g class="art-fg" filter="url(#aDrop)"><path d="M28 52V30H50M150 30H172V52M172 148V170H150M50 170H28V148" fill="none" stroke="#ffcc4d" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><path d="M44 148C62 104 92 160 112 120S140 78 150 66" stroke="#fff" stroke-width="18" fill="none" stroke-linecap="round"/><path d="M44 148C62 104 92 160 112 120S140 78 150 66" stroke="#12302a" stroke-width="3" stroke-dasharray="2 12" fill="none" stroke-linecap="round" opacity=".35"/><circle cx="152" cy="62" r="14" fill="url(#aW)"/><circle cx="156" cy="58" r="3" fill="url(#aK)"/><path d="M164 54l10-6m-10 6 12 2" stroke="#ffcc4d" stroke-width="3" stroke-linecap="round"/></g></svg></span>
+                <span class="tile-cat">Vision</span>
+                <span class="tile-name">mm-deepsnake</span>
+                <span class="tile-desc">Snake-species classifier for Myanmar</span>
+                
+              </a>
+            </li>
+            <li class="tile" style="--c:#58a65c">
+              <a href="https://github.com/MinSiThu/Podoco" rel="noopener">
+                <span class="tile-art"><svg class="art" viewBox="0 0 200 200" aria-hidden="true" focusable="false"><circle cx="100" cy="100" r="92" fill="url(#aGlow)"/><circle cx="100" cy="100" r="78" fill="none" stroke="#ffffff" stroke-width="1.6" stroke-dasharray="1.5 7" stroke-linecap="round" opacity=".45"/><circle cx="100" cy="100" r="60" fill="#ffffff" opacity=".07"/><path d="M81.8 17.2Q82.7 20.8 86.3 21.7Q82.7 22.6 81.8 26.2Q80.9 22.6 77.3 21.7Q80.9 20.8 81.8 17.2Z" fill="#ffffff" opacity=".85"/><path d="M15.9 128.7Q17.2 133.7 22.2 135.0Q17.2 136.2 15.9 141.2Q14.7 136.2 9.7 135.0Q14.7 133.7 15.9 128.7Z" fill="#ffffff" opacity=".85"/><path d="M159.5 32.0Q160.5 35.9 164.4 36.9Q160.5 37.9 159.5 41.8Q158.5 37.9 154.6 36.9Q158.5 35.9 159.5 32.0Z" fill="#ffffff" opacity=".85"/><circle cx="67.8" cy="45.9" r="2.0" fill="#ffffff" opacity=".5"/><circle cx="132.5" cy="173.5" r="2.4" fill="#ffffff" opacity=".5"/><circle cx="133.8" cy="150.0" r="1.9" fill="#ffffff" opacity=".5"/><circle cx="138.6" cy="114.1" r="2.4" fill="#ffffff" opacity=".5"/><ellipse cx="100" cy="176" rx="54" ry="7" fill="#000" opacity=".14"/><g class="art-fg" filter="url(#aDrop)"><rect x="60" y="30" width="80" height="140" rx="16" fill="url(#aK)"/><rect x="68" y="42" width="64" height="112" rx="8" fill="url(#aC)"/><path d="M100 140Q68 104 100 62Q132 104 100 140Z" fill="#3e8a3a"/><path d="M100 68V136" stroke="#fff3dc" stroke-width="3"/><g fill="#b8862a"><circle cx="90" cy="104" r="5"/><circle cx="110" cy="116" r="4"/><circle cx="108" cy="92" r="3"/></g><rect x="68" y="98" width="64" height="4" fill="url(#aG)" opacity=".9"/><circle cx="152" cy="48" r="16" fill="url(#aG)"/><path d="M145 48l5 5 9-10" stroke="#12302a" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g></svg></span>
+                <span class="tile-cat">Mobile</span>
+                <span class="tile-name">Podoco</span>
+                <span class="tile-desc">Plant-disease detection app</span>
+                
+              </a>
+            </li>
+            <li class="tile" style="--c:#3d8fe0">
+              <a href="https://github.com/MinSiThu/Face-Detector-App" rel="noopener">
+                <span class="tile-art"><svg class="art" viewBox="0 0 200 200" aria-hidden="true" focusable="false"><circle cx="100" cy="100" r="92" fill="url(#aGlow)"/><circle cx="100" cy="100" r="78" fill="none" stroke="#ffffff" stroke-width="1.6" stroke-dasharray="1.5 7" stroke-linecap="round" opacity=".45"/><circle cx="100" cy="100" r="60" fill="#ffffff" opacity=".07"/><path d="M166.4 137.9Q167.8 143.5 173.4 144.9Q167.8 146.3 166.4 151.9Q165.0 146.3 159.4 144.9Q165.0 143.5 166.4 137.9Z" fill="#ffffff" opacity=".85"/><path d="M189.1 98.3Q189.8 101.2 192.6 101.9Q189.8 102.6 189.1 105.4Q188.4 102.6 185.6 101.9Q188.4 101.2 189.1 98.3Z" fill="#ffffff" opacity=".85"/><path d="M26.4 135.4Q27.1 138.3 29.9 139.0Q27.1 139.7 26.4 142.5Q25.7 139.7 22.8 139.0Q25.7 138.3 26.4 135.4Z" fill="#ffffff" opacity=".85"/><circle cx="22.9" cy="64.0" r="2.3" fill="#ffffff" opacity=".5"/><circle cx="64.1" cy="57.0" r="1.4" fill="#ffffff" opacity=".5"/><circle cx="153.3" cy="178.4" r="1.3" fill="#ffffff" opacity=".5"/><circle cx="134.9" cy="123.5" r="2.1" fill="#ffffff" opacity=".5"/><ellipse cx="100" cy="176" rx="54" ry="7" fill="#000" opacity=".14"/><g class="art-fg" filter="url(#aDrop)"><path d="M40 58V36H62M138 36H160V58M160 142V164H138M62 164H40V142" fill="none" stroke="#ffcc4d" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="100" cy="100" r="44" fill="url(#aC)"/><path d="M58 92a42 42 0 0 1 84 0q-20-22-42-12q-22-10-42 12Z" fill="url(#aK)"/><g fill="url(#aK)"><circle cx="84" cy="102" r="5"/><circle cx="116" cy="102" r="5"/></g><path d="M86 120q14 12 28 0" stroke="#12302a" stroke-width="5" fill="none" stroke-linecap="round"/><g fill="url(#aG)"><circle cx="84" cy="102" r="2"/><circle cx="116" cy="102" r="2"/><circle cx="100" cy="112" r="3"/></g><rect x="40" y="99" width="120" height="3" fill="url(#aG)" opacity=".8"/></g></svg></span>
+                <span class="tile-cat">Mobile</span>
+                <span class="tile-name">Face Detector</span>
+                <span class="tile-desc">On-device face detection in Flutter</span>
+                
+              </a>
+            </li>
+        </ul>
+      </div>
+      <div class="group" id="g-health">
+        <header class="group-head">
+          <h3 class="group-title">Health Data</h3>
+          <p>Open medical datasets for clinicians and researchers</p>
+          <span class="group-count">4 projects</span>
+        </header>
+        <ul class="tiles">
+            <li class="tile" style="--c:#c9404f">
+              <a href="https://huggingface.co/datasets/jojo-ai-mst/Myanmar-Tuberculosis-Guidelines-Instructions" rel="noopener">
+                <span class="tile-art"><svg class="art" viewBox="0 0 200 200" aria-hidden="true" focusable="false"><circle cx="100" cy="100" r="92" fill="url(#aGlow)"/><circle cx="100" cy="100" r="78" fill="none" stroke="#ffffff" stroke-width="1.6" stroke-dasharray="1.5 7" stroke-linecap="round" opacity=".45"/><circle cx="100" cy="100" r="60" fill="#ffffff" opacity=".07"/><path d="M96.4 179.9Q97.5 184.1 101.6 185.1Q97.5 186.2 96.4 190.4Q95.4 186.2 91.2 185.1Q95.4 184.1 96.4 179.9Z" fill="#ffffff" opacity=".85"/><path d="M141.0 169.4Q142.2 173.8 146.6 175.0Q142.2 176.1 141.0 180.5Q139.9 176.1 135.5 175.0Q139.9 173.8 141.0 169.4Z" fill="#ffffff" opacity=".85"/><path d="M29.0 134.2Q30.0 138.2 33.9 139.2Q30.0 140.2 29.0 144.1Q28.0 140.2 24.0 139.2Q28.0 138.2 29.0 134.2Z" fill="#ffffff" opacity=".85"/><circle cx="43.7" cy="162.6" r="2.0" fill="#ffffff" opacity=".5"/><circle cx="41.4" cy="60.8" r="2.2" fill="#ffffff" opacity=".5"/><circle cx="74.1" cy="90.2" r="1.4" fill="#ffffff" opacity=".5"/><circle cx="128.3" cy="17.5" r="2.2" fill="#ffffff" opacity=".5"/><ellipse cx="100" cy="176" rx="54" ry="7" fill="#000" opacity=".14"/><g class="art-fg" filter="url(#aDrop)"><path d="M100 30V82" stroke="#fff" stroke-width="9" stroke-linecap="round"/><path d="M95 66C68 62 48 98 50 138C52 156 72 160 86 150C96 142 95 112 95 66Z" fill="url(#aW)"/><path d="M105 66C132 62 152 98 150 138C148 156 128 160 114 150C104 142 105 112 105 66Z" fill="url(#aW)"/><path d="M100 82L82 98M100 82L118 98M82 98L74 116M118 98L126 116" stroke="#12302a" stroke-width="4" stroke-linecap="round" fill="none" opacity=".3"/><g fill="url(#aG)"><circle cx="70" cy="132" r="7"/><circle cx="84" cy="120" r="4"/><circle cx="130" cy="136" r="5"/></g><rect x="132" y="34" width="40" height="30" rx="6" fill="url(#aC)"/><text x="152" y="56" font-family="'Bricolage Grotesque','Inter',sans-serif" font-size="20" font-weight="800" fill="#12302a" text-anchor="middle">TB</text></g></svg></span>
+                <span class="tile-cat">Dataset</span>
+                <span class="tile-name">TB Guidelines</span>
+                <span class="tile-desc">Myanmar tuberculosis instructions</span>
+                
+              </a>
+            </li>
+            <li class="tile" style="--c:#d9577a">
+              <a href="https://huggingface.co/datasets/jojo-ai-mst/Burmese-Microbiology-1K" rel="noopener">
+                <span class="tile-art"><svg class="art" viewBox="0 0 200 200" aria-hidden="true" focusable="false"><circle cx="100" cy="100" r="92" fill="url(#aGlow)"/><circle cx="100" cy="100" r="78" fill="none" stroke="#ffffff" stroke-width="1.6" stroke-dasharray="1.5 7" stroke-linecap="round" opacity=".45"/><circle cx="100" cy="100" r="60" fill="#ffffff" opacity=".07"/><path d="M127.7 175.2Q129.0 180.3 134.1 181.6Q129.0 182.9 127.7 188.0Q126.4 182.9 121.3 181.6Q126.4 180.3 127.7 175.2Z" fill="#ffffff" opacity=".85"/><path d="M179.8 132.4Q180.9 136.8 185.4 138.0Q180.9 139.1 179.8 143.5Q178.7 139.1 174.3 138.0Q178.7 136.8 179.8 132.4Z" fill="#ffffff" opacity=".85"/><path d="M81.0 173.8Q81.9 177.8 85.9 178.8Q81.9 179.8 81.0 183.8Q80.0 179.8 76.0 178.8Q80.0 177.8 81.0 173.8Z" fill="#ffffff" opacity=".85"/><circle cx="168.7" cy="45.6" r="1.3" fill="#ffffff" opacity=".5"/><circle cx="65.9" cy="169.3" r="1.5" fill="#ffffff" opacity=".5"/><circle cx="159.1" cy="127.6" r="1.5" fill="#ffffff" opacity=".5"/><circle cx="71.4" cy="136.8" r="2.3" fill="#ffffff" opacity=".5"/><ellipse cx="100" cy="176" rx="54" ry="7" fill="#000" opacity=".14"/><g class="art-fg" filter="url(#aDrop)"><circle cx="100" cy="104" r="64" fill="url(#aW)"/><circle cx="100" cy="104" r="54" fill="url(#aC)"/><path d="M60 60a64 64 0 0 1 40-20" stroke="#fff" stroke-width="6" fill="none" stroke-linecap="round" opacity=".7"/><rect x="66" y="81" width="24" height="10" rx="5" fill="url(#aK)" opacity=".6" transform="rotate(30 78 86)"/><rect x="110" y="115" width="24" height="10" rx="5" fill="url(#aK)" opacity=".6" transform="rotate(-20 122 120)"/><rect x="84" y="129" width="24" height="10" rx="5" fill="url(#aK)" opacity=".6" transform="rotate(70 96 134)"/><rect x="116" y="77" width="24" height="10" rx="5" fill="url(#aK)" opacity=".6" transform="rotate(-50 128 82)"/><circle cx="104" cy="100" r="5" fill="url(#aG)"/><circle cx="112" cy="96" r="5" fill="url(#aG)"/><circle cx="108" cy="106" r="5" fill="url(#aG)"/><circle cx="72" cy="118" r="5" fill="url(#aG)"/><circle cx="80" cy="124" r="5" fill="url(#aG)"/><circle cx="138" cy="104" r="5" fill="url(#aG)"/><path d="M66 104q-10 6-14 -2" stroke="#12302a" stroke-width="2.5" fill="none" opacity=".5"/></g></svg></span>
+                <span class="tile-cat">Dataset</span>
+                <span class="tile-name">Microbiology 1K</span>
+                <span class="tile-desc">Microbiology Q&amp;A in Burmese</span>
+                
+              </a>
+            </li>
+            <li class="tile" style="--c:#2f6f8f">
+              <a href="https://huggingface.co/datasets/jojo-ai-mst/hospital-antibiotics-usage" rel="noopener">
+                <span class="tile-art"><svg class="art" viewBox="0 0 200 200" aria-hidden="true" focusable="false"><circle cx="100" cy="100" r="92" fill="url(#aGlow)"/><circle cx="100" cy="100" r="78" fill="none" stroke="#ffffff" stroke-width="1.6" stroke-dasharray="1.5 7" stroke-linecap="round" opacity=".45"/><circle cx="100" cy="100" r="60" fill="#ffffff" opacity=".07"/><path d="M63.1 23.7Q63.9 26.8 66.9 27.6Q63.9 28.3 63.1 31.4Q62.3 28.3 59.3 27.6Q62.3 26.8 63.1 23.7Z" fill="#ffffff" opacity=".85"/><path d="M13.2 93.1Q14.2 97.1 18.2 98.1Q14.2 99.1 13.2 103.1Q12.2 99.1 8.2 98.1Q12.2 97.1 13.2 93.1Z" fill="#ffffff" opacity=".85"/><path d="M16.8 128.4Q17.5 131.2 20.4 131.9Q17.5 132.7 16.8 135.5Q16.1 132.7 13.2 131.9Q16.1 131.2 16.8 128.4Z" fill="#ffffff" opacity=".85"/><circle cx="73.5" cy="27.0" r="1.8" fill="#ffffff" opacity=".5"/><circle cx="164.0" cy="152.2" r="1.9" fill="#ffffff" opacity=".5"/><circle cx="158.5" cy="32.4" r="2.0" fill="#ffffff" opacity=".5"/><circle cx="155.2" cy="71.5" r="1.8" fill="#ffffff" opacity=".5"/><ellipse cx="100" cy="176" rx="54" ry="7" fill="#000" opacity=".14"/><g class="art-fg" filter="url(#aDrop)"><g transform="rotate(-32 92 92)"><rect x="40" y="72" width="104" height="40" rx="20" fill="url(#aW)"/><path d="M92 72H124A20 20 0 0 1 124 112H92Z" fill="url(#aG)"/><rect x="52" y="80" width="30" height="6" rx="3" fill="url(#aW)" opacity=".6"/></g><g transform="rotate(24 134 140)"><rect x="104" y="126" width="64" height="26" rx="13" fill="url(#aC)"/><path d="M136 126H155A13 13 0 0 1 155 152H136Z" fill="url(#aK)" opacity=".85"/></g><circle cx="54" cy="146" r="16" fill="url(#aW)"/><path d="M42 146H66" stroke="#12302a" stroke-width="3" opacity=".3"/></g></svg></span>
+                <span class="tile-cat">Dataset</span>
+                <span class="tile-name">Antibiotics</span>
+                <span class="tile-desc">Hospital antibiotic usage data</span>
+                
+              </a>
+            </li>
+            <li class="tile" style="--c:#a64b9a">
+              <a href="https://huggingface.co/datasets/jojo-ai-mst/Mpox-Myanmar" rel="noopener">
+                <span class="tile-art"><svg class="art" viewBox="0 0 200 200" aria-hidden="true" focusable="false"><circle cx="100" cy="100" r="92" fill="url(#aGlow)"/><circle cx="100" cy="100" r="78" fill="none" stroke="#ffffff" stroke-width="1.6" stroke-dasharray="1.5 7" stroke-linecap="round" opacity=".45"/><circle cx="100" cy="100" r="60" fill="#ffffff" opacity=".07"/><path d="M17.8 103.3Q18.8 107.3 22.9 108.3Q18.8 109.4 17.8 113.4Q16.8 109.4 12.7 108.3Q16.8 107.3 17.8 103.3Z" fill="#ffffff" opacity=".85"/><path d="M73.5 174.3Q74.6 178.7 79.0 179.8Q74.6 180.8 73.5 185.2Q72.4 180.8 68.1 179.8Q72.4 178.7 73.5 174.3Z" fill="#ffffff" opacity=".85"/><path d="M70.5 19.0Q71.6 23.4 76.1 24.6Q71.6 25.7 70.5 30.1Q69.4 25.7 65.0 24.6Q69.4 23.4 70.5 19.0Z" fill="#ffffff" opacity=".85"/><circle cx="43.4" cy="173.9" r="2.2" fill="#ffffff" opacity=".5"/><circle cx="102.7" cy="168.1" r="1.5" fill="#ffffff" opacity=".5"/><circle cx="97.0" cy="22.4" r="1.9" fill="#ffffff" opacity=".5"/><circle cx="54.2" cy="99.1" r="2.0" fill="#ffffff" opacity=".5"/><ellipse cx="100" cy="176" rx="54" ry="7" fill="#000" opacity=".14"/><g class="art-fg" filter="url(#aDrop)"><path d="M100 166C70 126 54 104 54 80A46 46 0 0 1 146 80C146 104 130 126 100 166Z" fill="url(#aW)"/><circle cx="100" cy="80" r="30" fill="url(#aC)"/><line x1="114.8" y1="86.1" x2="123.1" y2="89.6" stroke="#12302a" stroke-width="3.5" stroke-linecap="round"/><circle cx="123.1" cy="89.6" r="3.5" fill="url(#aK)"/><line x1="106.1" y1="94.8" x2="109.6" y2="103.1" stroke="#12302a" stroke-width="3.5" stroke-linecap="round"/><circle cx="109.6" cy="103.1" r="3.5" fill="url(#aK)"/><line x1="93.9" y1="94.8" x2="90.4" y2="103.1" stroke="#12302a" stroke-width="3.5" stroke-linecap="round"/><circle cx="90.4" cy="103.1" r="3.5" fill="url(#aK)"/><line x1="85.2" y1="86.1" x2="76.9" y2="89.6" stroke="#12302a" stroke-width="3.5" stroke-linecap="round"/><circle cx="76.9" cy="89.6" r="3.5" fill="url(#aK)"/><line x1="85.2" y1="73.9" x2="76.9" y2="70.4" stroke="#12302a" stroke-width="3.5" stroke-linecap="round"/><circle cx="76.9" cy="70.4" r="3.5" fill="url(#aK)"/><line x1="93.9" y1="65.2" x2="90.4" y2="56.9" stroke="#12302a" stroke-width="3.5" stroke-linecap="round"/><circle cx="90.4" cy="56.9" r="3.5" fill="url(#aK)"/><line x1="106.1" y1="65.2" x2="109.6" y2="56.9" stroke="#12302a" stroke-width="3.5" stroke-linecap="round"/><circle cx="109.6" cy="56.9" r="3.5" fill="url(#aK)"/><line x1="114.8" y1="73.9" x2="123.1" y2="70.4" stroke="#12302a" stroke-width="3.5" stroke-linecap="round"/><circle cx="123.1" cy="70.4" r="3.5" fill="url(#aK)"/><circle cx="100" cy="80" r="15" fill="url(#aG)"/><circle cx="95" cy="76" r="3" fill="url(#aK)" opacity=".4"/><circle cx="106" cy="84" r="2.5" fill="url(#aK)" opacity=".4"/></g></svg></span>
+                <span class="tile-cat">Dataset</span>
+                <span class="tile-name">Mpox Myanmar</span>
+                <span class="tile-desc">Mpox resources for Myanmar</span>
+                
+              </a>
+            </li>
+        </ul>
+      </div>
+      <div class="group" id="g-knowledge">
+        <header class="group-head">
+          <h3 class="group-title">Open Knowledge</h3>
+          <p>Burmese culture and learning, made machine-readable</p>
+          <span class="group-count">4 projects</span>
+        </header>
+        <ul class="tiles">
+            <li class="tile" style="--c:#2f9e62">
+              <a href="https://huggingface.co/datasets/jojo-ai-mst/Myanmar-Agricutlure-1K" rel="noopener">
+                <span class="tile-art"><svg class="art" viewBox="0 0 200 200" aria-hidden="true" focusable="false"><circle cx="100" cy="100" r="92" fill="url(#aGlow)"/><circle cx="100" cy="100" r="78" fill="none" stroke="#ffffff" stroke-width="1.6" stroke-dasharray="1.5 7" stroke-linecap="round" opacity=".45"/><circle cx="100" cy="100" r="60" fill="#ffffff" opacity=".07"/><path d="M9.4 86.6Q10.6 91.3 15.3 92.5Q10.6 93.7 9.4 98.4Q8.2 93.7 3.5 92.5Q8.2 91.3 9.4 86.6Z" fill="#ffffff" opacity=".85"/><path d="M180.3 110.9Q181.0 113.8 184.0 114.5Q181.0 115.3 180.3 118.2Q179.6 115.3 176.6 114.5Q179.6 113.8 180.3 110.9Z" fill="#ffffff" opacity=".85"/><path d="M181.9 72.3Q183.1 77.2 188.1 78.4Q183.1 79.7 181.9 84.6Q180.7 79.7 175.8 78.4Q180.7 77.2 181.9 72.3Z" fill="#ffffff" opacity=".85"/><circle cx="179.7" cy="120.8" r="1.8" fill="#ffffff" opacity=".5"/><circle cx="176.1" cy="134.4" r="2.3" fill="#ffffff" opacity=".5"/><circle cx="81.4" cy="60.9" r="1.4" fill="#ffffff" opacity=".5"/><circle cx="103.8" cy="169.3" r="1.8" fill="#ffffff" opacity=".5"/><g class="art-fg" filter="url(#aDrop)"><circle cx="150" cy="54" r="20" fill="url(#aG)"/><path d="M14 178Q100 124 186 178Z" fill="url(#aW)" opacity=".3"/><path d="M70 168Q70 110 88 62" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round"/><ellipse cx="66.6" cy="117.8" rx="5" ry="10" fill="url(#aC)" transform="rotate(-29 66.6 117.8)"/><ellipse cx="80.6" cy="117.8" rx="5" ry="10" fill="url(#aC)" transform="rotate(41 80.6 117.8)"/><ellipse cx="68.6" cy="106.2" rx="5" ry="10" fill="url(#aC)" transform="rotate(-29 68.6 106.2)"/><ellipse cx="82.6" cy="106.2" rx="5" ry="10" fill="url(#aC)" transform="rotate(41 82.6 106.2)"/><ellipse cx="71.1" cy="94.8" rx="5" ry="10" fill="url(#aC)" transform="rotate(-29 71.1 94.8)"/><ellipse cx="85.1" cy="94.8" rx="5" ry="10" fill="url(#aC)" transform="rotate(41 85.1 94.8)"/><ellipse cx="74.0" cy="83.6" rx="5" ry="10" fill="url(#aC)" transform="rotate(-29 74.0 83.6)"/><ellipse cx="88.0" cy="83.6" rx="5" ry="10" fill="url(#aC)" transform="rotate(41 88.0 83.6)"/><ellipse cx="77.3" cy="72.7" rx="5" ry="10" fill="url(#aC)" transform="rotate(-29 77.3 72.7)"/><ellipse cx="91.3" cy="72.7" rx="5" ry="10" fill="url(#aC)" transform="rotate(41 91.3 72.7)"/><path d="M104 168Q104 110 100 62" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round"/><ellipse cx="96.2" cy="117.8" rx="5" ry="10" fill="url(#aC)" transform="rotate(-36 96.2 117.8)"/><ellipse cx="110.2" cy="117.8" rx="5" ry="10" fill="url(#aC)" transform="rotate(34 110.2 117.8)"/><ellipse cx="95.7" cy="106.2" rx="5" ry="10" fill="url(#aC)" transform="rotate(-36 95.7 106.2)"/><ellipse cx="109.7" cy="106.2" rx="5" ry="10" fill="url(#aC)" transform="rotate(34 109.7 106.2)"/><ellipse cx="95.2" cy="94.8" rx="5" ry="10" fill="url(#aC)" transform="rotate(-36 95.2 94.8)"/><ellipse cx="109.2" cy="94.8" rx="5" ry="10" fill="url(#aC)" transform="rotate(34 109.2 94.8)"/><ellipse cx="94.6" cy="83.6" rx="5" ry="10" fill="url(#aC)" transform="rotate(-36 94.6 83.6)"/><ellipse cx="108.6" cy="83.6" rx="5" ry="10" fill="url(#aC)" transform="rotate(34 108.6 83.6)"/><ellipse cx="93.8" cy="72.7" rx="5" ry="10" fill="url(#aC)" transform="rotate(-36 93.8 72.7)"/><ellipse cx="107.8" cy="72.7" rx="5" ry="10" fill="url(#aC)" transform="rotate(34 107.8 72.7)"/><path d="M134 168Q134 110 114 62" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round"/><ellipse cx="123.0" cy="117.8" rx="5" ry="10" fill="url(#aC)" transform="rotate(-42 123.0 117.8)"/><ellipse cx="137.0" cy="117.8" rx="5" ry="10" fill="url(#aC)" transform="rotate(28 137.0 117.8)"/><ellipse cx="120.7" cy="106.2" rx="5" ry="10" fill="url(#aC)" transform="rotate(-42 120.7 106.2)"/><ellipse cx="134.7" cy="106.2" rx="5" ry="10" fill="url(#aC)" transform="rotate(28 134.7 106.2)"/><ellipse cx="118.0" cy="94.8" rx="5" ry="10" fill="url(#aC)" transform="rotate(-42 118.0 94.8)"/><ellipse cx="132.0" cy="94.8" rx="5" ry="10" fill="url(#aC)" transform="rotate(28 132.0 94.8)"/><ellipse cx="114.8" cy="83.6" rx="5" ry="10" fill="url(#aC)" transform="rotate(-42 114.8 83.6)"/><ellipse cx="128.8" cy="83.6" rx="5" ry="10" fill="url(#aC)" transform="rotate(28 128.8 83.6)"/></g></svg></span>
+                <span class="tile-cat">Dataset</span>
+                <span class="tile-name">Agriculture 1K</span>
+                <span class="tile-desc">Farm knowledge in Burmese</span>
+                <span class="tile-meta">★ 9</span>
+              </a>
+            </li>
+            <li class="tile" style="--c:#b2652b">
+              <a href="https://huggingface.co/datasets/jojo-ai-mst/Rakhine-Proverbs" rel="noopener">
+                <span class="tile-art"><svg class="art" viewBox="0 0 200 200" aria-hidden="true" focusable="false"><circle cx="100" cy="100" r="92" fill="url(#aGlow)"/><circle cx="100" cy="100" r="78" fill="none" stroke="#ffffff" stroke-width="1.6" stroke-dasharray="1.5 7" stroke-linecap="round" opacity=".45"/><circle cx="100" cy="100" r="60" fill="#ffffff" opacity=".07"/><path d="M111.3 174.6Q112.7 179.9 118.0 181.3Q112.7 182.6 111.3 187.9Q110.0 182.6 104.7 181.3Q110.0 179.9 111.3 174.6Z" fill="#ffffff" opacity=".85"/><path d="M156.9 29.2Q158.3 34.5 163.6 35.8Q158.3 37.2 156.9 42.4Q155.6 37.2 150.3 35.8Q155.6 34.5 156.9 29.2Z" fill="#ffffff" opacity=".85"/><path d="M70.1 14.2Q71.3 18.7 75.8 19.8Q71.3 21.0 70.1 25.5Q69.0 21.0 64.5 19.8Q69.0 18.7 70.1 14.2Z" fill="#ffffff" opacity=".85"/><circle cx="35.0" cy="37.8" r="2.2" fill="#ffffff" opacity=".5"/><circle cx="21.8" cy="42.0" r="1.4" fill="#ffffff" opacity=".5"/><circle cx="118.4" cy="67.3" r="2.2" fill="#ffffff" opacity=".5"/><circle cx="123.1" cy="161.7" r="1.4" fill="#ffffff" opacity=".5"/><ellipse cx="100" cy="176" rx="54" ry="7" fill="#000" opacity=".14"/><g class="art-fg" filter="url(#aDrop)"><rect x="52" y="48" width="96" height="104" fill="url(#aC)"/><rect x="42" y="38" width="116" height="20" rx="10" fill="url(#aW)"/><rect x="42" y="142" width="116" height="20" rx="10" fill="url(#aW)"/><text x="100" y="132" font-family="Georgia,serif" font-size="96" font-weight="700" fill="#ffcc4d" text-anchor="middle">“</text><rect x="70" y="124" width="60" height="6" rx="3" fill="url(#aK)" opacity=".22"/><rect x="78" y="134" width="44" height="6" rx="3" fill="url(#aK)" opacity=".22"/></g></svg></span>
+                <span class="tile-cat">Dataset</span>
+                <span class="tile-name">Rakhine Proverbs</span>
+                <span class="tile-desc">Proverbs in the Arakan language</span>
+                <span class="tile-meta">★ 7</span>
+              </a>
+            </li>
+            <li class="tile" style="--c:#c88a2e">
+              <a href="https://github.com/MinSiThu/Awesome-Burmese-Books-OpenSource" rel="noopener">
+                <span class="tile-art"><svg class="art" viewBox="0 0 200 200" aria-hidden="true" focusable="false"><circle cx="100" cy="100" r="92" fill="url(#aGlow)"/><circle cx="100" cy="100" r="78" fill="none" stroke="#ffffff" stroke-width="1.6" stroke-dasharray="1.5 7" stroke-linecap="round" opacity=".45"/><circle cx="100" cy="100" r="60" fill="#ffffff" opacity=".07"/><path d="M166.2 39.6Q167.5 44.9 172.7 46.2Q167.5 47.5 166.2 52.8Q164.8 47.5 159.6 46.2Q164.8 44.9 166.2 39.6Z" fill="#ffffff" opacity=".85"/><path d="M22.7 116.5Q23.9 121.1 28.5 122.2Q23.9 123.4 22.7 128.0Q21.6 123.4 16.9 122.2Q21.6 121.1 22.7 116.5Z" fill="#ffffff" opacity=".85"/><path d="M179.3 69.8Q180.6 75.0 185.8 76.2Q180.6 77.5 179.3 82.7Q178.1 77.5 172.9 76.2Q178.1 75.0 179.3 69.8Z" fill="#ffffff" opacity=".85"/><circle cx="159.4" cy="92.1" r="1.4" fill="#ffffff" opacity=".5"/><circle cx="139.0" cy="65.1" r="2.2" fill="#ffffff" opacity=".5"/><circle cx="86.1" cy="42.5" r="1.8" fill="#ffffff" opacity=".5"/><circle cx="107.8" cy="70.1" r="2.4" fill="#ffffff" opacity=".5"/><ellipse cx="100" cy="176" rx="54" ry="7" fill="#000" opacity=".14"/><g class="art-fg" filter="url(#aDrop)"><rect x="44" y="132" width="112" height="24" rx="5" fill="url(#aW)"/><rect x="52" y="108" width="100" height="24" rx="5" fill="url(#aC)"/><rect x="40" y="84" width="108" height="24" rx="5" fill="url(#aG)"/><path d="M56 132V156M66 108V132M134 84V108" stroke="#12302a" stroke-width="3" opacity=".25"/><text x="100" y="126" font-family="'Noto Sans Myanmar','Myanmar Sangam MN','Padauk',sans-serif" font-size="18" font-weight="700" fill="#12302a" text-anchor="middle">စာ</text><g transform="rotate(-14 120 58)"><path d="M120 76Q100 62 76 66V40Q100 36 120 50Z" fill="url(#aW)"/><path d="M120 76Q140 62 164 66V40Q140 36 120 50Z" fill="url(#aC)"/></g></g></svg></span>
+                <span class="tile-cat">Corpus</span>
+                <span class="tile-name">Burmese Books</span>
+                <span class="tile-desc">Public-domain Burmese text corpus</span>
+                
+              </a>
+            </li>
+            <li class="tile" style="--c:#7b5ce0">
+              <a href="https://github.com/MinSiThu/style-your-x" rel="noopener">
+                <span class="tile-art"><svg class="art" viewBox="0 0 200 200" aria-hidden="true" focusable="false"><circle cx="100" cy="100" r="92" fill="url(#aGlow)"/><circle cx="100" cy="100" r="78" fill="none" stroke="#ffffff" stroke-width="1.6" stroke-dasharray="1.5 7" stroke-linecap="round" opacity=".45"/><circle cx="100" cy="100" r="60" fill="#ffffff" opacity=".07"/><path d="M152.1 20.5Q153.5 26.0 158.9 27.3Q153.5 28.7 152.1 34.2Q150.7 28.7 145.3 27.3Q150.7 26.0 152.1 20.5Z" fill="#ffffff" opacity=".85"/><path d="M17.9 76.2Q18.8 79.6 22.2 80.5Q18.8 81.3 17.9 84.7Q17.1 81.3 13.6 80.5Q17.1 79.6 17.9 76.2Z" fill="#ffffff" opacity=".85"/><path d="M68.3 15.8Q69.3 20.0 73.6 21.1Q69.3 22.2 68.3 26.4Q67.2 22.2 62.9 21.1Q67.2 20.0 68.3 15.8Z" fill="#ffffff" opacity=".85"/><circle cx="111.4" cy="124.5" r="2.3" fill="#ffffff" opacity=".5"/><circle cx="45.4" cy="131.4" r="2.4" fill="#ffffff" opacity=".5"/><circle cx="177.7" cy="175.2" r="1.6" fill="#ffffff" opacity=".5"/><circle cx="106.6" cy="133.6" r="1.5" fill="#ffffff" opacity=".5"/><ellipse cx="100" cy="176" rx="54" ry="7" fill="#000" opacity=".14"/><g class="art-fg" filter="url(#aDrop)"><rect x="40" y="38" width="96" height="124" rx="14" fill="url(#aW)"/><g><rect x="56" y="58" width="40" height="8" rx="4" fill="url(#aK)" opacity=".35"/><rect x="66" y="76" width="56" height="8" rx="4" fill="url(#aG)"/><rect x="66" y="94" width="38" height="8" rx="4" fill="url(#aK)" opacity=".2"/><rect x="56" y="112" width="52" height="8" rx="4" fill="url(#aK)" opacity=".35"/><rect x="66" y="130" width="44" height="8" rx="4" fill="url(#aG)"/></g><path d="M126 152L168 92L182 102L140 162Z" fill="url(#aK)"/><path d="M126 152L140 162L122 170Z" fill="url(#aC)"/><path d="M164 98L178 108" stroke="#ffcc4d" stroke-width="5"/></g></svg></span>
+                <span class="tile-cat">Guide</span>
+                <span class="tile-name">style-your-x</span>
+                <span class="tile-desc">Coding style guide in Burmese</span>
+                <span class="tile-meta">★ 13</span>
+              </a>
+            </li>
+        </ul>
+      </div>
+      <div class="group" id="g-platforms">
+        <header class="group-head">
+          <h3 class="group-title">Platforms &amp; Tools</h3>
+          <p>Engineering for fintech, Web3 and the web</p>
+          <span class="group-count">6 projects</span>
+        </header>
+        <ul class="tiles">
+            <li class="tile" style="--c:#1f5f7a">
+              <a href="https://github.com/MinSiThu/Fish-FIX" rel="noopener">
+                <span class="tile-art"><svg class="art" viewBox="0 0 200 200" aria-hidden="true" focusable="false"><circle cx="100" cy="100" r="92" fill="url(#aGlow)"/><circle cx="100" cy="100" r="78" fill="none" stroke="#ffffff" stroke-width="1.6" stroke-dasharray="1.5 7" stroke-linecap="round" opacity=".45"/><circle cx="100" cy="100" r="60" fill="#ffffff" opacity=".07"/><path d="M55.2 21.0Q56.5 26.3 61.8 27.6Q56.5 28.9 55.2 34.1Q53.9 28.9 48.7 27.6Q53.9 26.3 55.2 21.0Z" fill="#ffffff" opacity=".85"/><path d="M14.9 96.9Q15.9 100.9 19.9 101.9Q15.9 102.9 14.9 106.9Q13.9 102.9 9.9 101.9Q13.9 100.9 14.9 96.9Z" fill="#ffffff" opacity=".85"/><path d="M62.4 170.4Q63.8 175.9 69.3 177.2Q63.8 178.6 62.4 184.1Q61.1 178.6 55.6 177.2Q61.1 175.9 62.4 170.4Z" fill="#ffffff" opacity=".85"/><circle cx="50.8" cy="103.1" r="1.6" fill="#ffffff" opacity=".5"/><circle cx="48.6" cy="157.4" r="1.4" fill="#ffffff" opacity=".5"/><circle cx="26.5" cy="87.9" r="1.8" fill="#ffffff" opacity=".5"/><circle cx="124.0" cy="160.0" r="2.2" fill="#ffffff" opacity=".5"/><ellipse cx="100" cy="176" rx="54" ry="7" fill="#000" opacity=".14"/><g class="art-fg" filter="url(#aDrop)"><path d="M136 100L172 72L166 100L172 128Z" fill="url(#aC)"/><path d="M30 100Q84 44 142 100Q84 156 30 100Z" fill="url(#aW)"/><circle cx="58" cy="94" r="6" fill="url(#aK)"/><polyline points="64,118 80,108 94,114 108,92 124,98" fill="none" stroke="#ffcc4d" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><path d="M100 40l-10 18h10l-6 16" fill="none" stroke="#ffcc4d" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></g></svg></span>
+                <span class="tile-cat">Fintech</span>
+                <span class="tile-name">Fish-FIX</span>
+                <span class="tile-desc">Low-latency FIX client for Node.js</span>
+                <span class="tile-meta">New</span>
+              </a>
+            </li>
+            <li class="tile" style="--c:#e07a3c">
+              <a href="https://github.com/MinSiThu/ERC20-Implementation" rel="noopener">
+                <span class="tile-art"><svg class="art" viewBox="0 0 200 200" aria-hidden="true" focusable="false"><circle cx="100" cy="100" r="92" fill="url(#aGlow)"/><circle cx="100" cy="100" r="78" fill="none" stroke="#ffffff" stroke-width="1.6" stroke-dasharray="1.5 7" stroke-linecap="round" opacity=".45"/><circle cx="100" cy="100" r="60" fill="#ffffff" opacity=".07"/><path d="M18.1 130.3Q18.9 133.6 22.2 134.4Q18.9 135.3 18.1 138.5Q17.2 135.3 14.0 134.4Q17.2 133.6 18.1 130.3Z" fill="#ffffff" opacity=".85"/><path d="M16.2 75.9Q17.5 81.1 22.7 82.4Q17.5 83.7 16.2 88.9Q14.9 83.7 9.7 82.4Q14.9 81.1 16.2 75.9Z" fill="#ffffff" opacity=".85"/><path d="M86.7 6.8Q87.4 9.9 90.5 10.6Q87.4 11.4 86.7 14.5Q85.9 11.4 82.8 10.6Q85.9 9.9 86.7 6.8Z" fill="#ffffff" opacity=".85"/><circle cx="41.3" cy="150.6" r="2.3" fill="#ffffff" opacity=".5"/><circle cx="116.0" cy="21.5" r="1.4" fill="#ffffff" opacity=".5"/><circle cx="46.3" cy="79.9" r="2.1" fill="#ffffff" opacity=".5"/><circle cx="79.2" cy="38.6" r="1.9" fill="#ffffff" opacity=".5"/><ellipse cx="100" cy="176" rx="54" ry="7" fill="#000" opacity=".14"/><g class="art-fg" filter="url(#aDrop)"><path d="M30 150v12a36 12 0 0 0 72 0v-12Z" fill="#c9861c"/><ellipse cx="66" cy="150" rx="36" ry="12" fill="url(#aG)"/><path d="M30 135v12a36 12 0 0 0 72 0v-12Z" fill="#c9861c"/><ellipse cx="66" cy="135" rx="36" ry="12" fill="url(#aG)"/><path d="M30 120v12a36 12 0 0 0 72 0v-12Z" fill="#c9861c"/><ellipse cx="66" cy="120" rx="36" ry="12" fill="url(#aG)"/><path d="M30 105v12a36 12 0 0 0 72 0v-12Z" fill="#c9861c"/><ellipse cx="66" cy="105" rx="36" ry="12" fill="url(#aG)"/><circle cx="128" cy="88" r="44" fill="url(#aG)"/><circle cx="128" cy="88" r="44" fill="none" stroke="#fff" stroke-width="6"/><path d="M128 58L146 88L128 99L110 88Z" fill="url(#aK)"/><path d="M110 93L128 104L146 93L128 118Z" fill="url(#aK)" opacity=".7"/></g></svg></span>
+                <span class="tile-cat">Web3</span>
+                <span class="tile-name">ERC-20</span>
+                <span class="tile-desc">Token from scratch in Solidity</span>
+                
+              </a>
+            </li>
+            <li class="tile" style="--c:#e8613c">
+              <a href="https://github.com/MinSiThu/troll-hunter" rel="noopener">
+                <span class="tile-art"><svg class="art" viewBox="0 0 200 200" aria-hidden="true" focusable="false"><circle cx="100" cy="100" r="92" fill="url(#aGlow)"/><circle cx="100" cy="100" r="78" fill="none" stroke="#ffffff" stroke-width="1.6" stroke-dasharray="1.5 7" stroke-linecap="round" opacity=".45"/><circle cx="100" cy="100" r="60" fill="#ffffff" opacity=".07"/><path d="M16.3 76.6Q17.3 80.9 21.6 82.0Q17.3 83.0 16.3 87.3Q15.2 83.0 10.9 82.0Q15.2 80.9 16.3 76.6Z" fill="#ffffff" opacity=".85"/><path d="M167.0 52.4Q167.7 55.3 170.6 56.1Q167.7 56.8 167.0 59.7Q166.3 56.8 163.4 56.1Q166.3 55.3 167.0 52.4Z" fill="#ffffff" opacity=".85"/><path d="M49.0 159.4Q50.3 164.6 55.4 165.9Q50.3 167.2 49.0 172.3Q47.7 167.2 42.5 165.9Q47.7 164.6 49.0 159.4Z" fill="#ffffff" opacity=".85"/><circle cx="81.8" cy="108.9" r="2.3" fill="#ffffff" opacity=".5"/><circle cx="49.1" cy="71.5" r="2.2" fill="#ffffff" opacity=".5"/><circle cx="17.1" cy="66.9" r="1.3" fill="#ffffff" opacity=".5"/><circle cx="47.5" cy="98.5" r="1.4" fill="#ffffff" opacity=".5"/><ellipse cx="100" cy="176" rx="54" ry="7" fill="#000" opacity=".14"/><g class="art-fg" filter="url(#aDrop)"><rect x="30" y="48" width="140" height="106" rx="14" fill="url(#aW)"/><path d="M30 62a14 14 0 0 1 14-14H156a14 14 0 0 1 14 14V72H30Z" fill="url(#aC)"/><g fill="url(#aK)" opacity=".45"><circle cx="46" cy="60" r="4"/><circle cx="58" cy="60" r="4"/><circle cx="70" cy="60" r="4"/></g><text x="88" y="130" font-family="'Bricolage Grotesque','Inter',sans-serif" font-size="50" font-weight="800" fill="#12302a" text-anchor="middle">{ }</text><g fill="none" stroke="#ffcc4d" stroke-width="6" stroke-linecap="round"><circle cx="142" cy="128" r="22"/><path d="M142 98V112M142 144V158M112 128H126M158 128H172"/></g><circle cx="142" cy="128" r="5" fill="url(#aK)"/></g></svg></span>
+                <span class="tile-cat">Web</span>
+                <span class="tile-name">troll-hunter</span>
+                <span class="tile-desc">A front-end JavaScript framework</span>
+                <span class="tile-meta">★ 27</span>
+              </a>
+            </li>
+            <li class="tile" style="--c:#e9a23b">
+              <a href="https://github.com/MinSiThu/ngapaw" rel="noopener">
+                <span class="tile-art"><svg class="art" viewBox="0 0 200 200" aria-hidden="true" focusable="false"><circle cx="100" cy="100" r="92" fill="url(#aGlow)"/><circle cx="100" cy="100" r="78" fill="none" stroke="#ffffff" stroke-width="1.6" stroke-dasharray="1.5 7" stroke-linecap="round" opacity=".45"/><circle cx="100" cy="100" r="60" fill="#ffffff" opacity=".07"/><path d="M101.1 8.8Q102.4 14.2 107.7 15.5Q102.4 16.8 101.1 22.1Q99.7 16.8 94.4 15.5Q99.7 14.2 101.1 8.8Z" fill="#ffffff" opacity=".85"/><path d="M126.9 13.3Q128.2 18.8 133.8 20.2Q128.2 21.6 126.9 27.1Q125.5 21.6 120.0 20.2Q125.5 18.8 126.9 13.3Z" fill="#ffffff" opacity=".85"/><path d="M162.3 28.0Q163.5 32.7 168.2 33.9Q163.5 35.0 162.3 39.7Q161.2 35.0 156.5 33.9Q161.2 32.7 162.3 28.0Z" fill="#ffffff" opacity=".85"/><circle cx="118.2" cy="165.9" r="2.2" fill="#ffffff" opacity=".5"/><circle cx="80.3" cy="133.0" r="1.6" fill="#ffffff" opacity=".5"/><circle cx="40.4" cy="71.8" r="2.0" fill="#ffffff" opacity=".5"/><circle cx="57.8" cy="121.6" r="1.7" fill="#ffffff" opacity=".5"/><ellipse cx="100" cy="176" rx="54" ry="7" fill="#000" opacity=".14"/><g class="art-fg" filter="url(#aDrop)"><path d="M100 40L154 68L100 96L46 68Z" fill="url(#aC)"/><path d="M46 68L100 96V160L46 132Z" fill="url(#aW)"/><path d="M154 68L100 96V160L154 132Z" fill="url(#aW)" opacity=".72"/><path d="M73 54L127 82V100" stroke="#ffcc4d" stroke-width="10" fill="none"/><path d="M60 112q14-12 28 0q-14 12-28 0Zm28 0l8-6v12Z" fill="url(#aK)" opacity=".75"/></g></svg></span>
+                <span class="tile-cat">Web</span>
+                <span class="tile-name">ngapaw</span>
+                <span class="tile-desc">npm package for developers</span>
+                <span class="tile-meta">★ 13</span>
+              </a>
+            </li>
+            <li class="tile" style="--c:#9a5fb0">
+              <a href="https://github.com/MinSiThu/CatDB" rel="noopener">
+                <span class="tile-art"><svg class="art" viewBox="0 0 200 200" aria-hidden="true" focusable="false"><circle cx="100" cy="100" r="92" fill="url(#aGlow)"/><circle cx="100" cy="100" r="78" fill="none" stroke="#ffffff" stroke-width="1.6" stroke-dasharray="1.5 7" stroke-linecap="round" opacity=".45"/><circle cx="100" cy="100" r="60" fill="#ffffff" opacity=".07"/><path d="M25.1 59.0Q25.9 61.9 28.8 62.7Q25.9 63.4 25.1 66.3Q24.4 63.4 21.5 62.7Q24.4 61.9 25.1 59.0Z" fill="#ffffff" opacity=".85"/><path d="M11.4 104.6Q12.7 109.8 17.9 111.1Q12.7 112.4 11.4 117.7Q10.1 112.4 4.9 111.1Q10.1 109.8 11.4 104.6Z" fill="#ffffff" opacity=".85"/><path d="M131.4 176.5Q132.5 180.8 136.8 181.8Q132.5 182.9 131.4 187.2Q130.4 182.9 126.1 181.8Q130.4 180.8 131.4 176.5Z" fill="#ffffff" opacity=".85"/><circle cx="32.0" cy="143.6" r="1.8" fill="#ffffff" opacity=".5"/><circle cx="83.1" cy="82.4" r="1.4" fill="#ffffff" opacity=".5"/><circle cx="106.1" cy="112.6" r="1.3" fill="#ffffff" opacity=".5"/><circle cx="180.4" cy="143.0" r="1.6" fill="#ffffff" opacity=".5"/><ellipse cx="100" cy="176" rx="54" ry="7" fill="#000" opacity=".14"/><g class="art-fg" filter="url(#aDrop)"><path d="M58 62L66 28L90 52Z" fill="url(#aW)"/><path d="M142 62L134 28L110 52Z" fill="url(#aW)"/><path d="M64 52L68 38L80 50Z" fill="url(#aG)"/><path d="M136 52L132 38L120 50Z" fill="url(#aG)"/><path d="M50 64V140A50 16 0 0 0 150 140V64Z" fill="url(#aW)"/><ellipse cx="100" cy="64" rx="50" ry="16" fill="url(#aC)"/><path d="M50 90A50 16 0 0 0 150 90M50 116A50 16 0 0 0 150 116" stroke="#12302a" stroke-width="3" fill="none" opacity=".18"/><g fill="url(#aK)"><ellipse cx="84" cy="102" rx="4" ry="6"/><ellipse cx="116" cy="102" rx="4" ry="6"/><path d="M96 112h8l-4 5Z"/></g><path d="M70 112H86M70 120H86M114 112H130M114 120H130" stroke="#12302a" stroke-width="2" opacity=".4"/></g></svg></span>
+                <span class="tile-cat">Data</span>
+                <span class="tile-name">CatDB</span>
+                <span class="tile-desc">A database written in JavaScript</span>
+                
+              </a>
+            </li>
+            <li class="tile" style="--c:#6b4bb8">
+              <a href="https://github.com/MinSiThu/PurpleBird-VM" rel="noopener">
+                <span class="tile-art"><svg class="art" viewBox="0 0 200 200" aria-hidden="true" focusable="false"><circle cx="100" cy="100" r="92" fill="url(#aGlow)"/><circle cx="100" cy="100" r="78" fill="none" stroke="#ffffff" stroke-width="1.6" stroke-dasharray="1.5 7" stroke-linecap="round" opacity=".45"/><circle cx="100" cy="100" r="60" fill="#ffffff" opacity=".07"/><path d="M28.3 39.1Q29.5 43.8 34.2 45.0Q29.5 46.2 28.3 50.9Q27.1 46.2 22.4 45.0Q27.1 43.8 28.3 39.1Z" fill="#ffffff" opacity=".85"/><path d="M23.5 123.6Q24.7 128.4 29.5 129.6Q24.7 130.8 23.5 135.6Q22.3 130.8 17.5 129.6Q22.3 128.4 23.5 123.6Z" fill="#ffffff" opacity=".85"/><path d="M19.2 50.8Q20.2 55.2 24.6 56.2Q20.2 57.3 19.2 61.7Q18.1 57.3 13.7 56.2Q18.1 55.2 19.2 50.8Z" fill="#ffffff" opacity=".85"/><circle cx="115.8" cy="95.2" r="1.5" fill="#ffffff" opacity=".5"/><circle cx="65.9" cy="96.6" r="1.9" fill="#ffffff" opacity=".5"/><circle cx="124.1" cy="39.5" r="1.4" fill="#ffffff" opacity=".5"/><circle cx="49.9" cy="64.0" r="1.7" fill="#ffffff" opacity=".5"/><ellipse cx="100" cy="176" rx="54" ry="7" fill="#000" opacity=".14"/><g class="art-fg" filter="url(#aDrop)"><rect x="30" y="72" width="140" height="94" rx="14" fill="url(#aK)"/><text x="48" y="126" font-family="ui-monospace,Menlo,monospace" font-size="30" font-weight="700" fill="#ffcc4d">&gt;_</text><rect x="48" y="140" width="70" height="6" rx="3" fill="url(#aW)" opacity=".3"/><path d="M118 72l-4 -12M132 72l2 -12" stroke="#fff3dc" stroke-width="3" stroke-linecap="round"/><ellipse cx="128" cy="50" rx="24" ry="16" fill="url(#aW)"/><circle cx="148" cy="38" r="11" fill="url(#aW)"/><path d="M157 35L170 39L157 43Z" fill="url(#aG)"/><circle cx="150" cy="36" r="2.5" fill="url(#aK)"/><path d="M108 48Q124 30 138 50Z" fill="url(#aC)"/></g></svg></span>
+                <span class="tile-cat">Systems</span>
+                <span class="tile-name">PurpleBird-VM</span>
+                <span class="tile-desc">Compiler and virtual machine in Go</span>
+                
+              </a>
+            </li>
+        </ul>
+      </div>
+      <p class="more-link"><a class="btn btn-ghost" href="https://github.com/MinSiThu?tab=repositories" rel="noopener">All 100+ repositories <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></p>
+      </div>
+    </section>
+
+    <!-- ============ Writing ============ -->
+    <section class="section alt" id="writing" aria-labelledby="writing-title">
+      <div class="wrap">
+      <header class="sec-head">
+        <p class="sec-label"><span>10</span>Writing</p>
+        <h2 id="writing-title">Explaining AI in Burmese and English</h2>
+        <p>Tutorials and stories on Medium and HackerNoon.</p>
+      </header>
+      <ul class="posts">
+        <li><a class="post-row" href="https://medium.com/@minsithu_53495/%E1%80%99%E1%80%96%E1%80%BC%E1%80%85%E1%80%BA%E1%80%99%E1%80%94%E1%80%B1%E1%80%9E%E1%80%AD%E1%80%96%E1%80%AD%E1%80%AF%E1%80%B7%E1%80%9C%E1%80%AD%E1%80%AF%E1%80%9C%E1%80%AC%E1%80%90%E1%80%B2%E1%80%B7-graph-based-rag-5ad4e9b4a535" rel="noopener"><span class="post-title" lang="my">မဖြစ်မနေသိဖို့လိုလာတဲ့ Graph based RAG</span><span class="post-when"><time datetime="2026-01-12">Jan 2026</time></span><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></li>
+        <li><a class="post-row" href="https://medium.com/@minsithu_53495/calculating-limits-in-sympy-9c1c4b6dba99" rel="noopener"><span class="post-title">Calculating Limits in SymPy</span><span class="post-when"><time datetime="2025-05-27">May 2025</time></span><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></li>
+        <li><a class="post-row" href="https://medium.com/@minsithu_53495/logic-and-proofs-with-sympy-in-burmese-ef16b295522a" rel="noopener"><span class="post-title">Logic and Proofs with SymPy in Burmese</span><span class="post-when"><time datetime="2025-04-23">Apr 2025</time></span><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></li>
+        <li><a class="post-row" href="https://hackernoon.com/myanmargpt-big-breaking-grounds-in-language-processing-how-to-generate-burmese-text" rel="noopener"><span class="post-title">MyanmarGPT-Big: Breaking ground in language processing</span><span class="post-when">HackerNoon</span><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></li>
+        <li><a class="post-row" href="https://medium.com/@minsithu_53495/myanmargpt-empowering-myanmar-through-the-first-usable-burmese-language-enabled-gpt-08d07bd707e8" rel="noopener"><span class="post-title">MyanmarGPT: Empowering Myanmar with the first usable Burmese GPT</span><span class="post-when">Medium</span><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></li>
+      </ul>
+      <p class="more-link"><a class="btn btn-ghost" href="https://medium.com/@minsithu_53495" rel="noopener">All articles on Medium <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></p>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ Contact ============ -->
+  <footer class="footer" id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div class="footer-cta">
+        <h2 id="contact-title">Have a project or a market to open?</h2>
+        <p>I take on contract roles in business development and AI delivery. Tell me what you're working on.</p>
+        <a class="btn btn-accent" href="https://www.linkedin.com/in/min-si-thu" rel="noopener">Message me on LinkedIn <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      </div>
+      <div class="footer-bottom">
+        <ul class="footer-links">
+          <li><a href="https://github.com/MinSiThu" rel="noopener me">GitHub</a></li>
+          <li><a href="https://huggingface.co/jojo-ai-mst" rel="noopener me">Hugging Face</a></li>
+          <li><a href="https://www.linkedin.com/in/min-si-thu" rel="noopener me">LinkedIn</a></li>
+          <li><a href="https://scholar.google.com/citations?user=VE9hhiMAAAAJ" rel="noopener me">Google Scholar</a></li>
+          <li><a href="https://medium.com/@minsithu_53495" rel="noopener me">Medium</a></li>
+          <li><a href="https://www.youtube.com/@mstengine286" rel="noopener me">YouTube</a></li>
+          <li><a href="https://twitter.com/minsith09364146" rel="noopener me">X / Twitter</a></li>
+          <li><a href="https://www.kaggle.com/minsithu" rel="noopener me">Kaggle</a></li>
+          <li><a href="https://leanpub.com/u/minsithu" rel="noopener me">Leanpub</a></li>
+        </ul>
+        <p>© 2026 Min Si Thu</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/assets/js/site.js" defer></script>
 </body>
 </html>

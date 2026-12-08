@@ -1,0 +1,13 @@
+{
+  "name": "Min Si Thu",
+  "short_name": "Min Si Thu",
+  "description": "AI engineer and creator of MyanmarGPT.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fbfaf7",
+  "theme_color": "#14213d",
+  "icons": [
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml" },
+    { "src": "/assets/imgs/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" }
+  ]
+}
